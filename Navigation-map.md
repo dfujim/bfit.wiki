@@ -5,10 +5,10 @@
     * [[Run Commands|https://github.com/dfujim/bfit/wiki/Run-Commands]]
     * [[Export Data|https://github.com/dfujim/bfit/wiki/Exporting#data]]
     * [[Export Fits|https://github.com/dfujim/bfit/wiki/Exporting#fits]]
-    * [[Save State|https://github.com/dfujim/bfit/wiki/Saving-and-Loading-State]]
-    * [[Load State|https://github.com/dfujim/bfit/wiki/Saving-and-Loading-State]]
-    * [[Close All Figures|https://github.com/dfujim/bfit/wiki/Close-All-Figures]]
-    * [[Exit|https://github.com/dfujim/bfit/wiki/Exit]]
+    * [[Save State|https://github.com/dfujim/bfit/wiki/Saving-and-Loading-State#save]]
+    * [[Load State|https://github.com/dfujim/bfit/wiki/Saving-and-Loading-State#load]]
+    * [[Close All Figures]]
+    * [[Exit]]
 
 * **Settings**
     * [[Data directory|https://github.com/dfujim/bfit/wiki/Data-directory]]
