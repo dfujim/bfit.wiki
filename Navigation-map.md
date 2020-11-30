@@ -28,9 +28,9 @@
     * [[NMR B1 Attenuation|https://github.com/dfujim/bfit/wiki/NMR-B1-Attenuation]]
     
 * **Draw Mode**
-    * [[Draw in new window|https://github.com/dfujim/bfit/wiki/Drawing]]
-    * [[Stack in existing window|https://github.com/dfujim/bfit/wiki/Drawing]]
-    * [[Redraw in existing window|https://github.com/dfujim/bfit/wiki/Drawing]]
+    * [[Draw in new window|https://github.com/dfujim/bfit/wiki/Drawing#draw-new]]
+    * [[Stack in existing window|https://github.com/dfujim/bfit/wiki/Drawing#draw-stack]]
+    * [[Redraw in existing window|https://github.com/dfujim/bfit/wiki/Drawing#re-draw]]
     * [[Try normalizing using fit|https://github.com/dfujim/bfit/wiki/Try-normalizing-using-fit]]
     * [[Draw 1f as PPM shift|https://github.com/dfujim/bfit/wiki/Draw-1f-as-PPM-shift]]
     * [[Draw residuals as standardized|https://github.com/dfujim/bfit/wiki/Draw-residuals-as-standardized]]
