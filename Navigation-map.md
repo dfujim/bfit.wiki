@@ -53,6 +53,6 @@
 
 # Tabs:
 
-* [[Inspect|https://github.com/dfujim/bfit/wiki/]]
-* [[Fetch|https://github.com/dfujim/bfit/wiki/]]
-* [[Fit|https://github.com/dfujim/bfit/wiki/]]
+* [[Inspect|https://github.com/dfujim/bfit/wiki/Inspect-Tab]]
+* [[Fetch|https://github.com/dfujim/bfit/wiki/Fetch-Tab]]
+* [[Fit|https://github.com/dfujim/bfit/wiki/Fit-Tab]]
