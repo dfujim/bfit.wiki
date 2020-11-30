@@ -1,0 +1,1 @@
+Set the scaling and units for the x-axis of several run modes. Useful for comparing 1w/1f modes or NMR/NQR runs. 
