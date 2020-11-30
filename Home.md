@@ -1,10 +1,10 @@
 Welcome to the bfit wiki!
 
 * [[Installation and first startup|https://github.com/dfujim/bfit/wiki/Installation-and-first-startup]]
-* The basics
-* Drawing in bfit
-* Keyboard shortcuts
-* Navigation map
-* Asymmetry calculation details
-* "How To" list
+* [[The basics|https://github.com/dfujim/bfit/wiki/The-basics]]
+* [[Drawing in bfit|https://github.com/dfujim/bfit/wiki/Drawing-in-bfit]]
+* [[Keyboard shortcuts|https://github.com/dfujim/bfit/wiki/Keyboard-shortcuts]]
+* [[Navigation map|https://github.com/dfujim/bfit/wiki/Navigation-map]]
+* [[Asymmetry calculation details|https://github.com/dfujim/bfit/wiki/Asymmetry-calculation]]
+* [["How To" list|https://github.com/dfujim/bfit/wiki/How-To]]
 
