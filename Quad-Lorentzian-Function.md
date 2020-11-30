@@ -6,7 +6,7 @@ def quadlorentzian(freq, nu_0, nu_q, eta, theta, phi,
 
 Superposition of Lorentzians according to 2nd order perturbation theory quadrupole splitting of the Zeeman interaction.
 
-**Arguments**
+## Arguments
 * `freq`: Frequencies at which to evaluate the function. Can be a `float` or an `np.ndarray`
 * `nu_0`: Larmor frequency 
 * `nu_q`: Quadrupole splitting frequency 
@@ -21,13 +21,13 @@ The definition of the quadrupole splitting frequency in this formulation is:
 
 <img src="https://render.githubusercontent.com/render/math?math=\Large \nu_q = \frac{3e^2Qq}{4I(2I-1)}">
 
-**Returns**
+## Returns
 
 Superimposed Lorentzian equations whose peak values correspond to the locations of a split Zeeman interaction by a quadrupole interaction with an electric field gradient. 
 
 Reference: [P. P. Man, "Quadrupolar Interactions", in Encyclopedia of Magnetic Resonance, edited by R. K. Harris and R. E. Wasylishen](https://doi.org/10.1002/9780470034590.emrstm0429.pub2)
         
-**Example**
+## Example
 ```python
 quadlorentzian(np.linspace(1e6,1e6+200,1000), 1e6+100, 10, 1, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 2)
 ```
