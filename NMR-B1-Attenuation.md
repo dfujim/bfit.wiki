@@ -1,0 +1,1 @@
+Set the β-NMR RF power attenuation based on a DAC attenuator. The conversion function is clearly non-linear, thus the conversion works based on a linear interpolation of the presented data. 
