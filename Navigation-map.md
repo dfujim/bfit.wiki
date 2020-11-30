@@ -3,8 +3,8 @@
 * **File**
     * [[Search Archive|https://github.com/dfujim/bfit/wiki/Search-Archive]]
     * [[Run Commands|https://github.com/dfujim/bfit/wiki/Run-Commands]]
-    * [[Export Data|https://github.com/dfujim/bfit/wiki/Exporting]]
-    * [[Export Fits|https://github.com/dfujim/bfit/wiki/Exporting]]
+    * [[Export Data|https://github.com/dfujim/bfit/wiki/Exporting#data]]
+    * [[Export Fits|https://github.com/dfujim/bfit/wiki/Exporting#fits]]
     * [[Save State|https://github.com/dfujim/bfit/wiki/Saving-and-Loading-State]]
     * [[Load State|https://github.com/dfujim/bfit/wiki/Saving-and-Loading-State]]
     * [[Close All Figures|https://github.com/dfujim/bfit/wiki/Close-All-Figures]]
