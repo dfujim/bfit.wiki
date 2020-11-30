@@ -1,6 +1,6 @@
 Welcome to the bfit wiki!
 
-* Installation and first startup
+* [[Installation and first startup|https://github.com/dfujim/bfit/wiki/Installation-and-first-startup]]
 * The basics
 * Drawing in bfit
 * Keyboard shortcuts
