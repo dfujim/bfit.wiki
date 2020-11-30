@@ -7,7 +7,7 @@ def fit_bdata(data, fn, omit=None, rebin=None, shared=None, hist_select='', xlim
 ## Arguments
 
 * `data`: list of [bdata objects](https://github.com/dfujim/bdata) (or single object)
-* `fn`: Function handle, or list of function handles (same as [`global_fitter`](#Global-Fitter))
+* `fn`: Function handle, or list of function handles (same as [`global_fitter`](Global-Fitter))
 * `omit`: list of strings of space-separated bin ranges to omit
 * `rebin`: asymmetry rebinning factor for both fitting and drawing
 * `shared`: Boolean list specifiying which parameters of `fn` are shared globally
