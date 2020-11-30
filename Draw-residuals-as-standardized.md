@@ -1,0 +1,1 @@
+Draw residuals in units of each point's error. Allows one to easily check for outlier sections of data which do not follow the trend, regardless of variance. 
