@@ -7,8 +7,8 @@
     * [[Export Fits|https://github.com/dfujim/bfit/wiki/Exporting#fits]]
     * [[Save State|https://github.com/dfujim/bfit/wiki/Saving-and-Loading-State#save]]
     * [[Load State|https://github.com/dfujim/bfit/wiki/Saving-and-Loading-State#load]]
-    * [[Close All Figures]]
-    * [[Exit]]
+    * Close All Figures
+    * Exit
 
 * **Settings**
     * [[Data directory|https://github.com/dfujim/bfit/wiki/Data-directory]]
