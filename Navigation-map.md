@@ -31,9 +31,10 @@
     * [[Draw in new window|https://github.com/dfujim/bfit/wiki/Drawing#draw-new]]
     * [[Stack in existing window|https://github.com/dfujim/bfit/wiki/Drawing#draw-stack]]
     * [[Redraw in existing window|https://github.com/dfujim/bfit/wiki/Drawing#re-draw]]
-    * [[Try normalizing using fit|https://github.com/dfujim/bfit/wiki/Try-normalizing-using-fit]]
-    * [[Draw 1f as PPM shift|https://github.com/dfujim/bfit/wiki/PPM-reference-frequency]]
+    * [[Draw after fitting|https://github.com/dfujim/bfit/wiki/Draw-after-fitting]]
+    * [[Normalize with fit results|https://github.com/dfujim/bfit/wiki/Try-normalizing-using-fit]]
     * [[Draw residuals as standardized|https://github.com/dfujim/bfit/wiki/Draw-residuals-as-standardized]]
+    * [[Draw 1f as PPM shift|https://github.com/dfujim/bfit/wiki/PPM-reference-frequency]]
     * [[Use NBM in asymmetry|https://github.com/dfujim/bfit/wiki/Use-NBM-in-asymmetry]]
 
 * **Minimizer**
