@@ -6,5 +6,4 @@ Welcome to the bfit wiki!
 * [[Keyboard shortcuts|https://github.com/dfujim/bfit/wiki/Keyboard-shortcuts]]
 * [[Navigation map|https://github.com/dfujim/bfit/wiki/Navigation-map]]
 * [[Asymmetry calculation details|https://github.com/dfujim/bfit/wiki/Asymmetry-calculation]]
-* [["How To" list|https://github.com/dfujim/bfit/wiki/How-To]]
 
