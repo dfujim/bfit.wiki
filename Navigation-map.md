@@ -1,4 +1,12 @@
-# Menu bar: 
+# Tabs
+
+* [[Inspect|https://github.com/dfujim/bfit/wiki/Inspect-Tab]]
+* [[Fetch|https://github.com/dfujim/bfit/wiki/Fetch-Tab]]
+* [[Fit|https://github.com/dfujim/bfit/wiki/Fit-Tab]]
+
+---
+
+# Menu bar
 
 * **File**
     * [[Search Archive|https://github.com/dfujim/bfit/wiki/Search-Archive]]
@@ -48,11 +56,3 @@
     * [[What's new?|https://github.com/dfujim/bfit/releases]]
     * [[Report an issue|https://github.com/dfujim/bfit/issues]]
     * [[Update bfit|https://github.com/dfujim/bfit/wiki/Update-bfit]]
-
----
-
-# Tabs:
-
-* [[Inspect|https://github.com/dfujim/bfit/wiki/Inspect-Tab]]
-* [[Fetch|https://github.com/dfujim/bfit/wiki/Fetch-Tab]]
-* [[Fit|https://github.com/dfujim/bfit/wiki/Fit-Tab]]
