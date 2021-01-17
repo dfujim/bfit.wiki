@@ -1,4 +1,4 @@
-Chi-squared minimization with parameters shared across multiple data sets.
+Chi-squared minimization with parameters shared across multiple data sets ([[source|https://github.com/dfujim/bfit/blob/master/bfit/fitting/global_fitter.py]]). 
 
 ## Constructor
 
