@@ -1,4 +1,4 @@
-Stretched exponential convoluted with square beam pulse for fitting pulsed β-NMR spin-lattice relaxation (SLR) measurements. 
+Stretched exponential convoluted with square beam pulse for fitting pulsed β-NMR spin-lattice relaxation (SLR) measurements (source: [[1|https://github.com/dfujim/bfit/blob/master/bfit/fitting/functions.py]], [[2|https://github.com/dfujim/bfit/blob/master/bfit/fitting/integrator.pyx]]). 
 
 ## Constructor
 
