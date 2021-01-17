@@ -3,15 +3,15 @@ Once you have the program up and running, here's how to run bfit at a minimal le
 # Menu bar
 
 * File
-    * Look here for [[load|Load State]]/[[save|Save State]] options as well as [[data|Export Data]] and [[fit|Export Fit]] export options. 
-    * The calculators give you access to what [[B0|NQR B0 Calculator]] and [[B1|NMR B1 Calculator]] are for NQR and NMR respectively. 
+    * Look here for [[load/save|Saving and Loading State]] options as well as [[data|Exporting]] and [[fit|Exporting]] export options. 
+    * The calculators give you access to what [[B0|NQR B0]] and [[B1|NMR B1]] are for NQR and NMR respectively. 
 
 * Settings
     * The main thing to be aware of is setting the probe species, which is critically important for fitting mode "2" runs. Default is <sup>8</sup>Li. 
     * Also useful are the label defaults which automatically change the legend entries in the drawn figures.
 
 * Draw Mode
-    * Set the [[drawing mode|]], which changes the behaviour of all the draw buttons
+    * Set the [[drawing mode|Drawing]], which changes the behaviour of all the draw buttons
 
 # Inspect tab
 
