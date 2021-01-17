@@ -1,4 +1,4 @@
-Conveience wrapper for the [`iminuit.Minuit`](https://iminuit.readthedocs.io/en/stable/) class, with pre-defined chi-squared.
+Conveience wrapper for the [`iminuit.Minuit`](https://iminuit.readthedocs.io/en/stable/) class, with pre-defined chi-squared ([[source|https://github.com/dfujim/bfit/blob/master/bfit/fitting/minuit.py]]).
 
 ## Constructor
 
