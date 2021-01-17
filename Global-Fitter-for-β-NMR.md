@@ -1,4 +1,4 @@
-Uses `global_fitter` to fit β-NMR asymmetry, calculated by the [bdata object](https://github.com/dfujim/bdata).
+Uses `global_fitter` to fit β-NMR asymmetry, calculated by the [bdata object](https://github.com/dfujim/bdata) ([[source|https://github.com/dfujim/bfit/blob/master/bfit/fitting/global_bdata_fitter.py]]).
 
 ## Constructor
 
