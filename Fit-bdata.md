@@ -1,4 +1,4 @@
-Function for fitting a list of bdata objects with shared or independant variables. Backend to GUI fitting. 
+Function for fitting a list of bdata objects with shared or independant variables. Backend to GUI fitting ([[source|https://github.com/dfujim/bfit/blob/master/bfit/fitting/fit_bdata.py]]). 
 
 ```python
 def fit_bdata(data, fn, omit=None, rebin=None, shared=None, hist_select='', xlims=None, asym_mode='c', fixed=None, minimizer='migrad', **kwargs)
