@@ -1,4 +1,4 @@
-Superposition of two pulsed exponentials, for convenience. 
+Superposition of two pulsed exponentials, for convenience (source: [[1|https://github.com/dfujim/bfit/blob/master/bfit/fitting/functions.py]], [[2|https://github.com/dfujim/bfit/blob/master/bfit/fitting/integrator.pyx]]). 
 
 ## Constructor
 
