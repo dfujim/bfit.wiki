@@ -4,7 +4,7 @@ def quadlorentzian(freq, nu_0, nu_q, eta, theta, phi,
                    fwhm0, fwhm1, fwhm2, fwhm3, I)
 ```
 
-Superposition of Lorentzians according to 2nd order perturbation theory quadrupole splitting of the Zeeman interaction.
+Superposition of Lorentzians according to 2nd order perturbation theory quadrupole splitting of the Zeeman interaction [ [[source|https://github.com/dfujim/bfit/blob/master/bfit/fitting/functions.py]] ]
 
 ## Arguments
 * `freq`: Frequencies at which to evaluate the function. Can be a `float` or an `np.ndarray`
