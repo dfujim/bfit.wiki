@@ -2,7 +2,7 @@
 def gaussian(freq, mean, sigma, amp)
 ```
 
-Your standard Gaussian function, inverted for ease of fitting β-NMR resonances.
+Your standard Gaussian function, inverted for ease of fitting β-NMR resonances ([[source|https://github.com/dfujim/bfit/blob/master/bfit/fitting/functions.py]]).
 
 ## Arguments
 * `freq`: Frequencies at which to evaluate the function. Can be a `float` or an `np.ndarray`
