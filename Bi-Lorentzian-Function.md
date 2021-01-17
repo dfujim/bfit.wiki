@@ -1,7 +1,7 @@
 ```python
 def bilorentzian(freq, peak, fwhmA, ampA, fwhmB, ampB)
 ```
-The superposition of two inverted Lorentzian functions (positive amplitude results in negative output) for fitting β-NMR resonances with the same peak value
+The superposition of two inverted Lorentzian functions (positive amplitude results in negative output) for fitting β-NMR resonances with the same peak value [ [[source|https://github.com/dfujim/bfit/blob/2339b69b6dc09a4ba1b70c0165a5dd3a817b6a6a/bfit/fitting/functions.py#L27-L29]] ]
 
 ## Arguments
 * `freq`: Frequencies at which to evaluate the Lorentzian. Can be a `float` or an `np.ndarray`
