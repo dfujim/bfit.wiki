@@ -112,7 +112,7 @@ Calculate the chi-squared per degree of freedom for each data set, and globally.
 
 Returns `(global chi2, list of chi2)`
 
-The chi-squared calculation follows the procedure outlined in the [`minuit`](#Minuit) object, noting that both the `trf` and `dogbox` algorithms use an internal chi-squared calculation and do not account for asymmetric errors or errors in x. 
+The chi-squared calculation follows the procedure outlined in the [`minuit`](https://github.com/dfujim/bfit/wiki/Minuit) object, noting that both the `trf` and `dogbox` algorithms use an internal chi-squared calculation and do not account for asymmetric errors or errors in x. 
 
 ## Get Parameters and Errors Function
 
