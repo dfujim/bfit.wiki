@@ -47,3 +47,9 @@ python3 -m bfit
 ```
 
 syntax, where ``python3`` may be replaced with any python3 executable. 
+
+# Testing your installation 
+
+This software has been tested against a number of other β-NMR analysis codes, particularly the codes of [R.M.L. McFadden](https://gitlab.com/rmlm) which were written independently in C++, but also [BNMROffice](https://github.com/dfujim/bfit/wiki/Example-Usage). The user is invited to follow the [example usage](https://github.com/dfujim/bfit/wiki/Example-Usage) to confirm their installation is behaving as expected. 
+
+
