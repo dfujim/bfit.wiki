@@ -1,16 +1,36 @@
+# Dependencies needed pre-install
+
+| Package | Install Instruction |
+|:-- | :--|
+Cython | `pip3 install --user Cython` |
+NumPy | `pip3 install --user numpy` |
+| Tkinter for python3 | [Directions](https://tkdocs.com/tutorial/install.html) |
+| python version 3.6 or higher | [Directions](https://www.python.org/downloads/) |
+
 # Installation
 
-Installation is as simple as `pip install bfit`. If you do not have root access, `pip install --user bfit` should work. 
+|  | Command |
+|:-- | :--|
+Install as user (recommended) | `pip install --user bfit` |
+Install as root | `pip install bfit` |
 
-To update to new versions, do `pip install --upgrade --user bfit`. 
+Note that `pip` should point to the python3 version. If the above does not work try `pip3` or `python3 -m pip` instead.
 
-You may want to set the environment variables `BNMR_ARCHIVE` and `BNQR_ARCHIVE`. If your files are in the year directory `2018`, then these variables should point to the directory containing all of the year directories. The structure is then
+# Optional Setup
 
-```bash
-$BNMR_ARCHIVE/year/file.msr
-```
+You may want to tell bfit where the data is stored. This is done by defining environment variables
+`BNMR_ARCHIVE` and `BNQR_ARCHIVE` (for convenience add this to your .bashrc script). The expected file format is as follows: 
 
-If these are not set, then bfit will fetch files from musr.ca and store them in the default location according to [[bdata|https://github.com/dfujim/bdata]]
+    /path/
+        bnmr/
+        bnqr/
+            2017/
+            2018/
+                045123.msr
+
+In this example, you would set `BNQR_ARCHIVE=/path/bnqr/` to the directory containing the year directories.
+
+If bfit cannot find the data, it will attempt to download the files from [musr.ca](http://musr.ca/mud/runSel.html) according to the defaults set in the [bdata](https://pypi.org/project/bdata/) package. 
 
 # First Startup 
 
