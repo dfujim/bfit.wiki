@@ -30,3 +30,8 @@ After fetching the data, you will now see that the fit tab is populated with you
 
 [[images/fit_tab.png]]
 
+Notes:
+
+* While the SLR fitting is quite robust, the resonances need well-set initial parameters to converge. Click on the "Initial Value" button to set these values graphically for each run.
+* You can draw and fit the parameters of these initial fits using the interface on the right. 
+* Select alternate minimizers from the menu bar at the top. Note that the minuit option will be very slow, especially in the case of shared parameters. 
