@@ -4,6 +4,8 @@ bfit has a large number of features. Here we cover the core functionality.
 
 On the inspect tab, type in the year and run number, then press "Fetch" to view the run header. Try with `2020` and `40123` for a SLR run, or `40037` for a resonance. You should see something like the below image. 
 
+[[images/inspect_tab.png]]
+
 Notes: 
 
 * Clicking "Draw" also fetches the run
@@ -13,6 +15,8 @@ Notes:
 # Fetch files in preparation for fitting
 
 Head to the fetch tab. Again, type in the year and run number and click on "Fetch" to get the data. Try fetching runs `40123, 40127` from the year `2020` to get the below screen. 
+
+[[images/fetch_tab.png]]
 
 Notes: 
 
@@ -24,5 +28,5 @@ Notes:
 
 After fetching the data, you will now see that the fit tab is populated with your runs. If you click "Fit", the program will run but the fit quality will be poor because the single exponential function happens to be a terrible choice for this data. Select the stretched exponential function ("Str Exp") and click fit again. You will see a popup with the fit lines superimposed on the data, and the below fit results. 
 
-
+[[images/fit_tab.png]]
 
