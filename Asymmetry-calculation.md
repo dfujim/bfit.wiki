@@ -7,8 +7,8 @@ While the calculation for β-NMR and β-NQR is the same, the geometry of the two
 | Combined | Split | Other |
 | :-- | :-- | :-- |
 | [Combined Asymmetry](#Combined-Asymmetry) | [Split Helicity](#Split-Helicity) | [Alpha Diffusion](#Alpha-Diffusion) |
-| [Normalized Combined](#Normalized-Combined) | [Split Counters]() | [Histograms](Histograms) |
-| [Combined Normalized](#Combined-Normalized) | [Positive/Negative Helicity](#Positive/Negative-Helicity) | |
+| [Normalized Combined](#Normalized-Combined) | [Split Counters](#Split-Counters) | [Histograms](#Histograms) |
+| [Combined Normalized](#Combined-Normalized) | [Positive/Negative Helicity](#PositiveNegative-Helicity) | |
 | [Shifted Combined](#Shifted-Combined) | [Shifted Split](#Shifted-Split) | |
 | | [Matched Helicity](#Matched-Helicity) | |
 | | [Matched Peak Finding](#Matched-Peak-Finding) | |
@@ -50,7 +50,9 @@ where _x_ is one of _F_, _B_, _L_, or _R_
 
 ## Alpha Diffusion
 
-For 2h mode only, currently only implemented on the NQR spectrometer. The ratio is the number of alpha counts divided by the number of beta counts, regardless of helicity: 
+For 2h mode only.
+
+The ratio is the number of alpha counts divided by the number of beta counts, regardless of helicity: 
 
 <img src="https://render.githubusercontent.com/render/math?math=\Large \frac{N_\alpha}{N_\beta}">
 
@@ -62,7 +64,7 @@ For example, this would be computed by
 
 For 20 and 2h modes only. 
 
-Normal (split helicity)[#Split-Helicity], with the (-) helicity mirrored across the mean. Useful for checking for rate distortion issues, which are present when the helicities are not symmetric.
+Normal [split helicity](#Split-Helicity), with the (-) helicity mirrored across the mean. Useful for checking for rate distortion issues, which are present when the helicities are not symmetric.
 
 ## Shifted Split
 
@@ -74,7 +76,7 @@ Draw the difference between the [split helicity](#Split-Helicty) and the helicit
 
 For modes 1f, 1n, and 1w only.
 
-Useful for comparing different runs with very different baselines. 
+Shift the [combined asymmetry](#Combined-Asymmetry) by the baseline value far off-resonance. Useful for comparing different runs with very different baselines. 
 
 * If a fit exists, subtract the baseline from the fit in the normalization, 
 * Otherwise estimate the baseline from the weighted average of the 5 largest frequency bins, and subtract that value.
@@ -83,7 +85,7 @@ Useful for comparing different runs with very different baselines.
 
 For modes 1f and 1w only.
 
-Normalize by the baseline value (divide by). 
+Normalize the [combined asymmetry](#Combined-Asymmetry) by the baseline value far off-resonance. 
 
 * If a fit exists, use the baseline from the fit in the normalization, 
 * Otherwise estimate the baseline from the weighted average of the 5 largest frequency bins.
@@ -92,7 +94,7 @@ Normalize by the baseline value (divide by).
 
 For modes 20 and 2h only.
 
-Normalize by the amplitude (divide by). 
+Normalize the [combined asymmetry](#Combined-Asymmetry) by the initial asymmetry. 
 
 * If a fit exists and has the parameter "amp": divide by the amp
 * Otherwise divide by the first value as an approximation of t=0. Note that the first value is affected by the rebinning to account for error in the first few bins, as they are often unreliable.
@@ -105,5 +107,5 @@ Flip the (-) helicity along the mean, find the position of the maximum and indic
 
 ## Histograms
 
-Draw the counts in the histograms, superimposed. Does not label with run number. Use for diagnosing low-level problems.
+Draw the raw counts in the histograms used in the asymmetry calculations. Includes the NBM. Does not label with run number. Use for diagnosing low-level problems. This drawing mode is not well-suited for stacking runs. 
 
