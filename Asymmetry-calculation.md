@@ -1,16 +1,23 @@
-# Variable Assignment
+The beta-asymmetry is directly proportional to the nuclear spin polarization of the implanted population. Its calculation is therefore very important for the analysis of the data in these experiments. bfit offers many options for the calculation of asymmetry, each for a different purpose.  
 
-In the following we shall treat only the B-NMR case. For B-NQR, simply associate ''F'' with ''R'' and ''B'' with ''L''. For the case of 1n runs (Rb cell scans), the neutral beam monitors are used, therefore associate ''F'' with ''NBMF'' and ''B'' with ''NBMB''
+While the calculation for β-NMR and β-NQR is the same, the geometry of the two spectrometers is different, and thus the labelling of the detectors. In the below, we assume the β-NMR spectrometer with forward (F) and backward (B) detectors. In NQR, simply associate "F" with "R" (right) and "B" with "L" (left). In the case where the neutral beam monitors (NBM) are used, the association is F -> NBMF and B -> NBMB.
+
+### Calculation Modes
+
+| Combined | Split | Other |
+| :-- | :-- | :-- |
+| [Combined Asymmetry](#Combined-Asymmetry) | [Split Helicity]() | [Alpha Diffusion]() |
+| [Normalized Combined]() | [Split Counters]() | [Histograms]() |
+| [Combined Normalized]() | [Positive/Negative Helicity]() | |
+| [Shifted Combined]() | [Shifted Split]() | |
+| | [Matched Helicity]() | |
+| | [Matched Peak Finding]() | |
 
 ---
 
-# Asymmetry Calculations
+## Combined Asymmetry
 
-## Split helicity
-
-<img src="https://render.githubusercontent.com/render/math?math=\Large A_{(%2B,-)} = \frac{F_{(%2B,-)}-B_{(%2B,-)}}{F_{(%2B,-)}%2BB_{(%2B,-)}}">
-
-## Combined helicity
+Bfit uses a 4-counter combined asymmetry calculation, in contrast to most other programs which average the two split helicity calculations. The advantage of this method is the elimination of detector rate distortions. 
 
 Let
 
@@ -20,7 +27,12 @@ then,
 
 <img src="https://render.githubusercontent.com/render/math?math=\Large \mathcal{A} = \frac{r-1}{r%2B1}">
 
-This corrects for inherent differences in detector rates (alpha corrections). 
+
+## Split helicity
+
+<img src="https://render.githubusercontent.com/render/math?math=\Large A_{(%2B,-)} = \frac{F_{(%2B,-)}-B_{(%2B,-)}}{F_{(%2B,-)}%2BB_{(%2B,-)}}">
+
+ 
 
 ## Positive/Negative helicity
 
