@@ -60,4 +60,6 @@ Testing bfit is most easily accomplished by comparing with a number of other ind
 
 These, and a number of un-published works from R.M.L. McFadden and W.A. MacFarlane, were used to test bfit. Most of them rely on the [MINUIT2 minimizer](https://root.cern.ch/doc/master/Minuit2Page.html) provided by [ROOT](https://root.cern/), so the bfit "migrad" minimizer should be used for a best comparison.
 
+The header information can be checked against that provided from the online [archive search](https://musr.ca/mud/runSel.html). For example, see the run headers for [run 40123 from 2020](https://musr.ca/mud/mud_hdrs.php?ray=Run 40123 from BNMR in 2020&cmd=heads&fn=data/BNMR/2020/040123.msr). 
+
 The user is invited to follow the [usage example](https://github.com/dfujim/bfit/wiki/Example-Usage) to confirm their installation is behaving as expected.
