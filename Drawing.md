@@ -1,5 +1,7 @@
 # Draw New
 
+See also the [drawing rules](https://github.com/dfujim/bfit/wiki/Drawing-Rules).
+
 ### Inspect Tab
 
 Create a new figure window for each run drawn, except the updating run. The updating run is always drawn as stacked. 
