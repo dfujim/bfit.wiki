@@ -135,13 +135,15 @@ Draw the raw counts in the histograms used in the asymmetry calculations. Includ
 
 2e mode only.
 
-Asymmetries for each time bin as calculated as normal, for each of the time bins. 
+Asymmetries for each time bin as calculated as normal, for each of the time bins. Displayed as a 3D plot showing both time and frequency axes.
 
 ## Difference Combined
 
 Working off of the raw asymmetry calculations we can combine asymmetries by taking the difference at the times t<sub>-1</sub> and t<sub>+1</sub>.
 
 ## Slopes Combined
+
+2e mode only.
 
 Working off of the raw asymmetry calculations we can combine asymmetries in the following way: 
 
