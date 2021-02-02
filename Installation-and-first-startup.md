@@ -50,6 +50,8 @@ syntax, where ``python3`` may be replaced with any python3 executable.
 
 # Testing your installation 
 
-This software has been tested against a number of other β-NMR analysis codes, particularly the codes of [R.M.L. McFadden](https://gitlab.com/rmlm) which were written independently in C++, but also [BNMROffice](https://github.com/dfujim/bfit/wiki/Example-Usage). The user is invited to follow the [example usage](https://github.com/dfujim/bfit/wiki/Example-Usage) to confirm their installation is behaving as expected. 
+This software has been tested against a number of other β-NMR analysis codes, particularly the codes of [R.M.L. McFadden](https://gitlab.com/users/rmlm/projects) and [BNMROffice](https://github.com/hsaadaoui/bnmroffice), which were written independently in C++. Both of these projects use the minuit minimizer in determining the least squares fits, so for comparable results choose the "migrad" minimizer in bfit. 
 
+Additionally, physica can be used with the [bnmrfit](https://gitlab.com/rmlm/bnmrfit) script to draw β-NMR data, however the curve fitting has much to be desired. 
 
+The user is also invited to follow the [usage example](https://github.com/dfujim/bfit/wiki/Example-Usage) to confirm their installation is behaving as expected.
