@@ -6,12 +6,12 @@ While the calculation for β-NMR and β-NQR is the same, the geometry of the two
 
 | Combined | Split | Other |
 | :-- | :-- | :-- |
-| [Combined Asymmetry](#Combined-Asymmetry) | [Split Helicity]() | [Alpha Diffusion]() |
-| [Normalized Combined]() | [Split Counters]() | [Histograms]() |
-| [Combined Normalized]() | [Positive/Negative Helicity]() | |
-| [Shifted Combined]() | [Shifted Split]() | |
-| | [Matched Helicity]() | |
-| | [Matched Peak Finding]() | |
+| [Combined Asymmetry](#Combined-Asymmetry) | [Split Helicity](#Split-Helicity) | [Alpha Diffusion](#Alpha Diffusion) |
+| [Normalized Combined](#Normalized-Combined) | [Split Counters]() | [Histograms](Histograms) |
+| [Combined Normalized](#Combined-Normalized) | [Positive/Negative Helicity](#Positive/Negative-Helicity) | |
+| [Shifted Combined](#Shifted-Combined) | [Shifted Split](#Shifted-Split) | |
+| | [Matched Helicity](#Matched-Helicity) | |
+| | [Matched Peak Finding](#Matched-Peak-Finding) | |
 
 ---
 
@@ -28,25 +28,29 @@ then,
 <img src="https://render.githubusercontent.com/render/math?math=\Large \mathcal{A} = \frac{r-1}{r%2B1}">
 
 
-## Split helicity
+## Split Helicity
+
+The asymmetry based on the forward and backward detectors for a single polarization, or helicity. The asymmetry for each is as follows: 
 
 <img src="https://render.githubusercontent.com/render/math?math=\Large A_{(%2B,-)} = \frac{F_{(%2B,-)}-B_{(%2B,-)}}{F_{(%2B,-)}%2BB_{(%2B,-)}}">
 
- 
+This mode draws both helicities in the same figure at once. 
 
-## Positive/Negative helicity
+## Positive/Negative Helicity
 
-Same calculation as the split helicity, but draws only one of the two helicites. 
+Same calculation as the [split helicity](#Split-Helicity), but draws only one of the two helicites. 
 
 ## Split Counters
+
+Similar to the [split helicity](#Split-Helicity) calculation, but use only a single counter and form the asymmetry based on the differences after changing the orientation of the initial polarization. Note that this method is extremely sensitive to rate distortion, especially in the case of time-integrated run modes such as 1f. Because the time-resolved modes (i.e., 20) switch the laser helicity much more frequently, the rate poses less (but still significant) issue. 
 
 <img src="https://render.githubusercontent.com/render/math?math=\Large A = \frac{x_%2B-x_-}{x_%2B%2Bx_-}">
 
 where _x_ is one of _F_, _B_, _L_, or _R_
 
-## Alpha Diffusion (2h only)
+## Alpha Diffusion
 
-The ratio is the number of alpha counts divided by the number of beta counts, regardless of helicity: 
+For 2h mode only, currently only implemented on the NQR spectrometer. The ratio is the number of alpha counts divided by the number of beta counts, regardless of helicity: 
 
 <img src="https://render.githubusercontent.com/render/math?math=\Large \frac{N_\alpha}{N_\beta}">
 
@@ -54,79 +58,52 @@ For example, this would be computed by
 
 <img src="https://render.githubusercontent.com/render/math?math=\Large \frac{(AL0_%2B)+(AL0_%2B)}{(R_%2B)%2B(R_-)%2B(L_%2B)%2B(L_-)}">
 
-## Matched Helicity (20, 2h only)
+## Matched Helicity 
 
-Normal split helicity, with the (-) helicity mirrored across the mean. Use to check for rate distortion issues.
+For 20 and 2h modes only. 
 
-## Shifted Split (1f, 1n, 1w only)
+Normal (split helicity)[#Split-Helicity], with the (-) helicity mirrored across the mean. Useful for checking for rate distortion issues, which are present when the helicities are not symmetric.
 
-Draw the difference between the split helicity and the helicity in the first bin. Crudely sets the baseline to zero by subtracting the weighted average of the 5 largest frequency bins. Use to compare spectra in different helicities. 
+## Shifted Split
 
-## Shifted Combined (1f, 1n, 1w only)
+For modes 1f, 1n, and 1w only.
+
+Draw the difference between the [split helicity](#Split-Helicty) and the helicity in the first bin. Crudely sets the baseline to zero by subtracting the weighted average of the 5 largest frequency bins. Use to compare spectra in different helicities, in the cases where the RF does not fully saturate the line when on resonance. 
+
+## Shifted Combined
+
+For modes 1f, 1n, and 1w only.
 
 Useful for comparing different runs with very different baselines. 
 
 * If a fit exists, subtract the baseline from the fit in the normalization, 
-* Otherwise estimate the baseline from the weighted average of the 5 largest frequency bins, and subtract that
+* Otherwise estimate the baseline from the weighted average of the 5 largest frequency bins, and subtract that value.
 
-## Normalized Combined (1f, 1w only)
+## Normalized Combined
+
+For modes 1f and 1w only.
 
 Normalize by the baseline value (divide by). 
 
 * If a fit exists, use the baseline from the fit in the normalization, 
 * Otherwise estimate the baseline from the weighted average of the 5 largest frequency bins.
 
-## Combined Normalized (20, 2h only)
+## Combined Normalize.
+
+For modes 20 and 2h only.
 
 Normalize by the amplitude (divide by). 
 
 * If a fit exists and has the parameter "amp": divide by the amp
 * Otherwise divide by the first value as an approximation of t=0. Note that the first value is affected by the rebinning to account for error in the first few bins, as they are often unreliable.
 
-## Matched Peak Finding (1n only)
+## Matched Peak Finding
 
-Flip the (-) along the mean, find the position of the maximum and indicate it. Useful for setting the Rb cell bias voltage. 
+For 1n mode only.
+
+Flip the (-) helicity along the mean, find the position of the maximum and indicate it. Useful for setting the Rb cell bias voltage. 
 
 ## Histograms
 
-Draw the counts in the histograms, superimposed. Does not label with run number
+Draw the counts in the histograms, superimposed. Does not label with run number. Use for diagnosing low-level problems.
 
----
-
-# 20 Mode 
-
-Removes prebeam bins. Time bins are ID'd by their centers, not the leading edge. 
-
----
-
-# 1F and 1N Scan Combination
-
-Multiscans are considered as a single scan with long integration time. Histogram bins are summed according to their frequency bin, errors are Poisson. Asymmetry is then calculated from the summed histograms. 
-
----
-
-# Alpha Tagging
-
-Computations are as in the 20 mode, but counters for β in coincidence with α are used separately from counters for β in coincidence with ᾱ (no α present), as well as the usual counters which do not take alpha tagging into consideration. 
-
----
-
-# 2E Mode 
-
-2E mode measures as a function of frequency over time, so one can either plot the asymmetry as a function of time, or combine the times by some method. For the following, let's say we have times t<sub>-2</sub>, t<sub>-1</sub>, t<sub>0</sub>, t<sub>+1</sub>, t<sub>+2</sub>
-
-## Raw
-
-Asymmetries for each time bin as calculated as normal, for each of the time bins. 
-
-## Difference Combined
-
-Working off of the raw asymmetry calculations we can combine asymmetries by taking the difference at the times t<sub>-1</sub> and t<sub>+1</sub>.
-
-## Slopes Combined
-
-Working off of the raw asymmetry calculations we can combine asymmetries in the following way: 
-
-1. For each frequency bin of times t<sub>-1</sub> and t<sub>-2</sub> as well as t<sub>+1</sub> and t<sub>+2</sub>, find the linear line of best fit. 
-2. Project these onto t<sub>0</sub>
-3. Take the difference 
