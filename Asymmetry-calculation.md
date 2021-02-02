@@ -6,7 +6,7 @@ While the calculation for β-NMR and β-NQR is the same, the geometry of the two
 
 | Combined | Split | Other |
 | :-- | :-- | :-- |
-| [Combined Asymmetry](#Combined-Asymmetry) | [Split Helicity](#Split-Helicity) | [Alpha Diffusion](#Alpha Diffusion) |
+| [Combined Asymmetry](#Combined-Asymmetry) | [Split Helicity](#Split-Helicity) | [Alpha Diffusion](#Alpha-Diffusion) |
 | [Normalized Combined](#Normalized-Combined) | [Split Counters]() | [Histograms](Histograms) |
 | [Combined Normalized](#Combined-Normalized) | [Positive/Negative Helicity](#Positive/Negative-Helicity) | |
 | [Shifted Combined](#Shifted-Combined) | [Shifted Split](#Shifted-Split) | |
@@ -88,7 +88,7 @@ Normalize by the baseline value (divide by).
 * If a fit exists, use the baseline from the fit in the normalization, 
 * Otherwise estimate the baseline from the weighted average of the 5 largest frequency bins.
 
-## Combined Normalize.
+## Combined Normalized
 
 For modes 20 and 2h only.
 
