@@ -49,6 +49,12 @@ then,
 
 <img src="https://render.githubusercontent.com/render/math?math=\Large \mathcal{A} = \frac{r-1}{r%2B1}">
 
+This is equivalent to 
+
+<img src="https://render.githubusercontent.com/render/math?math=\Large \mathcal{A} = \frac{\sqrt{B_%2BF_-}-\sqrt{F_%2BB_-}}{\sqrt{B_%2BF_-}%2B\sqrt{F_%2BB_-}}">
+
+which is the asymmetry formed from the geometric means of the histograms under exchange of both counter and helicity.
+
 
 ## Split Helicity
 
