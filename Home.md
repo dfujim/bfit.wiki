@@ -5,7 +5,7 @@ Welcome to the bfit wiki! This documentation covers the usage and functionality 
 
 ### Graphical User Interface
 
-* [[Tutorial example|https://github.com/dfujim/bfit/wiki/Example-Usage]]
+* [[Tutorial example|https://github.com/dfujim/bfit/wiki/GUI-Tutorial]]
 * [[Navigation map|https://github.com/dfujim/bfit/wiki/Navigation-map]]
 * [[Keyboard shortcuts|https://github.com/dfujim/bfit/wiki/Keyboard-shortcuts]]
 
