@@ -13,6 +13,28 @@ While the calculation for β-NMR and β-NQR is the same, the geometry of the two
 | | [Matched Helicity](#Matched-Helicity) | |
 | | [Matched Peak Finding](#Matched-Peak-Finding) | |
 
+### Pulsed beam mode
+
+In this case, bfit automatically removes the prebeam histogram bins as indicated by the PPG parameters stored in the run header. The only exception are a few NQR runs where the PPG parameters contain an off-by-one error. In this case, a warning is printed that the behaviour has changed and a threshold is applied to find the prebeam bins. The prebeam bins may be viewed by drawing the [raw histograms](#Histograms).
+
+### Combining scans
+
+In time-integrated run modes, many scans are taken and are saved as a function of time. These multi-scan runs are considered to be a single scan with long integration time. Histogram bins are summed according to their frequency bin, and the errors are calculated according to a Poisson distribution. The asymmetry is then calculated from the summed histograms. 
+
+### Alpha-tagged modes
+
+In 2h mode, betas may be selected which are in coincidence with an alpha or not. Computations are otherwise as in other time-resolved modes.
+
+### 2e mode
+
+This mode measures as a function of frequency and time, so one can either plot the asymmetry as a function of time, or combine the times by some method. For the following, let's say we have times t<sub>-2</sub>, t<sub>-1</sub>, t<sub>0</sub>, t<sub>+1</sub>, t<sub>+2</sub>.
+
+| 2e mode draw types |
+| :-- |
+| [Raw](#Raw) |
+| [Difference Combined](#Difference-Combined) |
+| [Slopes Combined](#Slopes-Combined) |
+
 ---
 
 ## Combined Asymmetry
@@ -109,3 +131,20 @@ Flip the (-) helicity along the mean, find the position of the maximum and indic
 
 Draw the raw counts in the histograms used in the asymmetry calculations. Includes the NBM. Does not label with run number. Use for diagnosing low-level problems. This drawing mode is not well-suited for stacking runs. 
 
+## Raw
+
+2e mode only.
+
+Asymmetries for each time bin as calculated as normal, for each of the time bins. 
+
+## Difference Combined
+
+Working off of the raw asymmetry calculations we can combine asymmetries by taking the difference at the times t<sub>-1</sub> and t<sub>+1</sub>.
+
+## Slopes Combined
+
+Working off of the raw asymmetry calculations we can combine asymmetries in the following way: 
+
+1. For each frequency bin of times t<sub>-1</sub> and t<sub>-2</sub> as well as t<sub>+1</sub> and t<sub>+2</sub>, find the linear line of best fit. 
+2. Project these onto t<sub>0</sub>
+3. Take the difference 
