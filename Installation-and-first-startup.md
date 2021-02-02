@@ -50,8 +50,14 @@ syntax, where ``python3`` may be replaced with any python3 executable.
 
 # Testing your installation 
 
-This software has been tested against a number of other β-NMR analysis codes, particularly the codes of [R.M.L. McFadden](https://gitlab.com/users/rmlm/projects) and [BNMROffice](https://github.com/hsaadaoui/bnmroffice), which were written independently in C++. Both of these projects use the minuit minimizer in determining the least squares fits, so for comparable results choose the "migrad" minimizer in bfit. 
+Testing bfit is most easily accomplished by comparing with a number of other independently developed codes:
 
-Additionally, physica can be used with the [bnmrfit](https://gitlab.com/rmlm/bnmrfit) script to draw β-NMR data, however the curve fitting has much to be desired. 
+* [bnmr_1f](https://gitlab.com/rmlm/bnmr_1f): A command line tool written by R.M.L. McFadden to analyze CW resonance (1f) measurements.
+* [bnmr_2e](https://gitlab.com/rmlm/bnmr_2e): A command line tool written by R.M.L. McFadden to analyze pulsed resonance (2e) measurements. 
+* [bnmrfit](https://gitlab.com/rmlm/bnmrfit) physica scripts: An older command line tool, well tested through well over a decade of use. The fitting is somewhat minimal however. 
+* [BNMROffice](https://github.com/hsaadaoui/bnmroffice): A GUI analysis tool similar to bfit, although out of date with regards to new run modes, and no longer maintained. 
+* [musrfit](http://lmu.web.psi.ch/musrfit/user/html/index.html#): A popular and extensive analysis tool for muSR experiments for which a library of [β-NMR functions](http://lmu.web.psi.ch/musrfit/user/html/user-libs.html) has been included by Z. Salman. 
 
-The user is also invited to follow the [usage example](https://github.com/dfujim/bfit/wiki/Example-Usage) to confirm their installation is behaving as expected.
+These, and a number of un-published works from R.M.L. McFadden and W.A. MacFarlane, were used to test bfit. Most of them rely on the [MINUIT2 minimizer](https://root.cern.ch/doc/master/Minuit2Page.html) provided by [ROOT](https://root.cern/), so the bfit "migrad" minimizer should be used for a best comparison.
+
+The user is invited to follow the [usage example](https://github.com/dfujim/bfit/wiki/Example-Usage) to confirm their installation is behaving as expected.
