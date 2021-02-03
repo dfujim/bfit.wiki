@@ -64,7 +64,14 @@ Each data set is not requred to be of the same length.
 | `dy_low` | input array of y lower error data sets [array1, array2, ...] |
 | `dycat_low` | concatenated y lower error data for global fitting |
 
-## Draw Function
+## Functions
+
+* [draw](#draw)
+* [fit](#fit)
+* [get_chi](#get_chi)
+* [get_par](#get_par)
+
+### draw
 
 ```python
 def draw(mode='stack', xlabel='', ylabel='', do_legend=False, labels=None, savefig='', **errorbar_args)
@@ -81,7 +88,7 @@ Draw the fit
 
 Returns list of `matplotlib.pyplot.figure` objects with drawn fits and data
 
-## Fit Function
+### fit
 
 ```python
 def fit(minimizer='migrad', **fitargs)
@@ -102,7 +109,7 @@ Keyword arguments
 
 Returns tuple of output arrays: `(parameters, lower errors, upper errors, covariance matrix)` with the same format as `get_par()` (below)
 
-## Get Chi-Squared Function
+### get_chi
 
 ```python
 def get_chi()
@@ -114,7 +121,7 @@ Returns `(global chi2, list of chi2)`
 
 The chi-squared calculation follows the procedure outlined in the [`minuit`](https://github.com/dfujim/bfit/wiki/Minuit) object, noting that both the `trf` and `dogbox` algorithms use an internal chi-squared calculation and do not account for asymmetric errors or errors in x. 
 
-## Get Parameters and Errors Function
+### get_par
 
 ```python
 def get_par()
