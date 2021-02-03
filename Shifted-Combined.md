@@ -4,3 +4,5 @@ Shift the [combined asymmetry](https://github.com/dfujim/bfit/wiki/Combined-Asym
 
 * If a fit exists, subtract the baseline from the fit in the normalization, 
 * Otherwise estimate the baseline from the weighted average of the 5 largest frequency bins, and subtract that value.
+
+[Back to asymmetry calculation overview](https://github.com/dfujim/bfit/wiki/Asymmetry-calculation)
