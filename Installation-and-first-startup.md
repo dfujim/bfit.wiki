@@ -47,3 +47,19 @@ python3 -m bfit
 ```
 
 syntax, where ``python3`` may be replaced with any python3 executable. 
+
+# Testing your installation 
+
+Testing bfit is most easily accomplished by comparing with a number of other independently developed codes:
+
+* [bnmr_1f](https://gitlab.com/rmlm/bnmr_1f): A command line tool written by R.M.L. McFadden to analyze CW resonance (1f) measurements.
+* [bnmr_2e](https://gitlab.com/rmlm/bnmr_2e): A command line tool written by R.M.L. McFadden to analyze pulsed resonance (2e) measurements. 
+* [bnmrfit](https://gitlab.com/rmlm/bnmrfit) physica scripts: An older command line tool, well tested through well over a decade of use. The fitting is somewhat minimal however. 
+* [BNMROffice](https://github.com/hsaadaoui/bnmroffice): A GUI analysis tool similar to bfit, although out of date with regards to new run modes, and no longer maintained. 
+* [musrfit](http://lmu.web.psi.ch/musrfit/user/html/index.html#): A popular and extensive analysis tool for muSR experiments for which a library of [β-NMR functions](http://lmu.web.psi.ch/musrfit/user/html/user-libs.html) has been included by Z. Salman. 
+
+These, and a number of un-published works from R.M.L. McFadden and W.A. MacFarlane, were used to test bfit. Most of them rely on the [MINUIT2 minimizer](https://root.cern.ch/doc/master/Minuit2Page.html) provided by [ROOT](https://root.cern/), so the bfit "migrad" minimizer should be used for a best comparison.
+
+The header information can be checked against that provided from the online [archive search](https://musr.ca/mud/runSel.html). For example, see the run headers for [run 40123 from 2020](https://musr.ca/mud/mud_hdrs.php?ray=Run%2040123%20from%20BNMR%20in%202020&cmd=heads&fn=data/BNMR/2020/040123.msr). 
+
+The user is invited to follow the [usage example](https://github.com/dfujim/bfit/wiki/Example-Usage) to confirm their installation is behaving as expected.
