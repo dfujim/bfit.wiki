@@ -17,13 +17,13 @@ data = bd.bdata(40308, 2020)
 # get the time, asymmetry, and error using the combined asymmetry
 t, a, da = data.asym("c")
 
-# draw the asymmetry
+# draw the asymmetry to see what we're doing
 plt.errorbar(t, a, da, fmt='.')
 ```
 
 # Fitting a single run
 
-We then need to get the fit function, and tell it which probe and beam on duration were used. We will use the minuit object provided by bfit to do the minimization, however any python minimizer can be used (for example, [curve_fit](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.curve_fit.html)). 
+We then need to get the fit function, and tell it which probe and beam on duration were used. We will use the minuit object provided by bfit to do the minimization, however any python minimizer can be used (for example, [curve_fit](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.curve_fit.html)). It may be useful to check out the API reference for the [pulsed stretched exponential function](https://github.com/dfujim/bfit/wiki/Pulsed-Streched-Exponential-Function) and the [minuit wrapper](https://github.com/dfujim/bfit/wiki/Minuit).
 
 Continuing from where we left off in the last section, 
 
@@ -48,7 +48,7 @@ plt.plot(t, p_str_exp(t, *par), 'k', zorder=10)
 
 # Shared parameter fitting
 
-We now turn to a more complicated fit, where we shared a parameter across two runs. In this case that parameter is the amplitude. While there is a [global fitter wrapper specific to β-NMR](β), we will use the base class to show its functionality. 
+We now turn to a more complicated fit, where we shared a parameter across two runs. In this case that parameter is the amplitude. While there is a [global fitter wrapper specific to β-NMR](β), we will use the base class to show its functionality. You may want to refer to the documentation for the [global fitter object](https://github.com/dfujim/bfit/wiki/Global-Fitter). 
 
 ```python
 import bdata as bd
