@@ -21,6 +21,12 @@ t, a, da = data.asym("c")
 plt.errorbar(t, a, da, fmt='.')
 ```
 
+which results in the following figure: 
+
+[[images/Figure_1.png]]
+
+with the x-axis as time and the y-axis as asymmetry. 
+
 # Fitting a single run
 
 We then need to get the fit function, and tell it which probe and beam on duration were used. We will use the minuit object provided by bfit to do the minimization, however any python minimizer can be used (for example, [curve_fit](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.curve_fit.html)). It may be useful to check out the API reference for the [pulsed stretched exponential function](https://github.com/dfujim/bfit/wiki/Pulsed-Streched-Exponential-Function) and the [minuit wrapper](https://github.com/dfujim/bfit/wiki/Minuit).
@@ -45,6 +51,40 @@ par = m.np_values()
 # draw the fit
 plt.plot(t, p_str_exp(t, *par), 'k', zorder=10)
 ```
+
+The terminal output is: 
+
+```
+┌──────────────────────────────────┬──────────────────────────────────────┐
+│ FCN = 1719                       │       Ncalls = 231 (231 total)       │
+│ EDM = 4.59e-05 (Goal: 0.0002)    │               up = 1.0               │
+├───────────────┬──────────────────┼──────────────────────────────────────┤
+│ Valid Minimum │ Valid Parameters │        No Parameters at limit        │
+├───────────────┴──────────────────┼──────────────────────────────────────┤
+│ Below EDM threshold (goal x 10)  │           Below call limit           │
+├───────────────┬──────────────────┼───────────┬─────────────┬────────────┤
+│   Hesse ok    │  Has Covariance  │ Accurate  │  Pos. def.  │ Not forced │
+└───────────────┴──────────────────┴───────────┴─────────────┴────────────┘
+┌──────────┬───────────────────────┬───────────────────────┬───────────────────────┐
+│          │       lambda_s        │         beta          │          amp          │
+├──────────┼───────────┬───────────┼───────────┬───────────┼───────────┬───────────┤
+│  Error   │  -0.0021  │  0.0021   │   -0.02   │   0.02    │  -0.0011  │  0.0012   │
+│  Valid   │   True    │   True    │   True    │   True    │   True    │   True    │
+│ At Limit │   False   │   False   │   False   │   False   │   False   │   False   │
+│ Max FCN  │   False   │   False   │   False   │   False   │   False   │   False   │
+│ New Min  │   False   │   False   │   False   │   False   │   False   │   False   │
+└──────────┴───────────┴───────────┴───────────┴───────────┴───────────┴───────────┘
+┌───┬──────────┬───────────┬───────────┬────────────┬────────────┬─────────┬─────────┬───────┐
+│   │ Name     │   Value   │ Hesse Err │ Minos Err- │ Minos Err+ │ Limit-  │ Limit+  │ Fixed │
+├───┼──────────┼───────────┼───────────┼────────────┼────────────┼─────────┼─────────┼───────┤
+│ 0 │ lambda_s │  0.0769   │  0.0021   │  -0.0021   │   0.0021   │         │         │       │
+│ 1 │ beta     │   0.526   │   0.020   │   -0.020   │   0.020    │         │         │       │
+│ 2 │ amp      │  0.1167   │  0.0011   │  -0.0011   │   0.0012   │         │         │       │
+└───┴──────────┴───────────┴───────────┴────────────┴────────────┴─────────┴─────────┴───────┘
+```
+which are the results of calls to the [iminuit package](https://iminuit.readthedocs.io), specifically the calls to `m.migrad`, `m.minos`, and `m.params`. The drawn figure shows the fit overlaid on the data drawn in the last section. 
+
+[[images/Figure_2.png]]
 
 # Shared parameter fitting
 
@@ -89,3 +129,16 @@ print(par)
 gchi, chi = gf.get_chi()
 print(gchi)
 ```
+
+The printed parameters are
+
+```
+[[0.07424127 0.48074714 0.11946754]
+ [0.35292229 0.53675213 0.11946754]]
+```
+
+with the first sub-array corresponding to the first run loaded. We note that the two sub-arrays share the same third parameter, as required by the set shared parameter. 
+
+The drawn output simply appends each run after each other to quickly check the fit quality: 
+
+[[images/Figure_3.png]]
