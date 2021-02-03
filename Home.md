@@ -11,4 +11,5 @@ Welcome to the bfit wiki! This documentation covers the usage and functionality 
 
 ### Application Programming Interface
 
+* [[Tutorial example|https://github.com/dfujim/bfit/wiki/API-Tutorial]]
 * [[Reference|https://github.com/dfujim/bfit/wiki/API-Reference]]
