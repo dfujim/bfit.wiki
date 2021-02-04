@@ -15,7 +15,7 @@ minuit(fn, x, y, dy=None, dx=None, dy_low=None, dx_low=None, fn_prime=None, fn_p
 * `dx_low`: [optional] if error in y is asymmetric. If not none, dx is upper error
 * `fn_prime`: [optional] function handle for the first derivative of `fn`. f'(x, a, b, c, ...)
 * `fn_prime_dx`: Spacing in x to calculate the derivative for default calculation
-* `name`: [optional] sequence of strings. If set, use this for 
+* `name`: [optional] sequence of strings. If set, use this for setting parameter names
 * `start`: [optional] sequence of numbers. Required if the function takes an array as input or if it has the form `f(x, *pars)`, and name is not defined. Default: 1, broadcasted to all inputs
 * `error`: [optional] sequence of numbers. Initial step sizes. 
 * `limit`: [optional] sequence of limits that restrict the range format: `[[low, high], [low, high], ...]` in which a parameter is varied by minuit., with `None`, `inf` or `-inf` used to disable limit
