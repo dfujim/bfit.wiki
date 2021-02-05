@@ -1,6 +1,6 @@
-# Draw New
-
 See also the [drawing rules](https://github.com/dfujim/bfit/wiki/Drawing-Rules).
+
+# Draw New
 
 ### Inspect Tab
 
