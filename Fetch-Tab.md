@@ -36,7 +36,7 @@ From top to bottom, left to right, here is a list of the interactive GUI objects
     * Set defaults in [[menu bar|Labels default]]
 
 * **Data/Fit/Res drawing mode checkboxes**:
-    * Check the box to show what you want to draw button to draw when pressed. The checkboxes are drawn stacked in the same window (for each run) regardless of draw mode. 
+    * Check the box to show what you want to draw button to draw when pressed. The checkboxes are drawn stacked in the same window (for each run) regardless of [draw mode](https://github.com/dfujim/bfit/wiki/Drawing). 
 
 * **Draw button**:
     * Draw the checked quantities (see above point).
@@ -57,7 +57,7 @@ From top to bottom, left to right, here is a list of the interactive GUI objects
     * Toggle the checked state of each run
 
 * **Draw button**:
-    * Draw all checked runs according to the draw mode. 
+    * Draw all checked runs according to the [draw mode](https://github.com/dfujim/bfit/wiki/Drawing). 
 
 * **Remove button**:
     * Remove all checked runs from the list of fetched runs. 
