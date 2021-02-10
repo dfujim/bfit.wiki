@@ -17,6 +17,8 @@ While the calculation for β-NMR and β-NQR is the same, the geometry of the two
 
 In this case, bfit automatically removes the prebeam histogram bins as indicated by the PPG parameters stored in the run header. The only exception are a few NQR runs where the PPG parameters contain an off-by-one error. In this case, a warning is printed that the behaviour has changed and a threshold is applied to find the prebeam bins. The prebeam bins may be viewed by drawing the [raw histograms](https://github.com/dfujim/bfit/wiki/Raw-Histograms).
 
+From pulsed beam mode one can also estimate the [deadtime](https://github.com/dfujim/bfit/wiki/Deadtime) of the rate counters. 
+
 ### Combining scans
 
 In time-integrated run modes, many scans are taken and are saved as a function of time. These multi-scan runs are considered to be a single scan with long integration time. Histogram bins are summed according to their frequency bin, and the errors are calculated according to a Poisson distribution. The asymmetry is then calculated from the summed histograms. 
