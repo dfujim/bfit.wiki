@@ -20,6 +20,7 @@
 
 * **Settings**
     * [[Data directory|https://github.com/dfujim/bfit/wiki/Data-directory]]
+    * [[Deadtime correction|https://github.com/dfujim/bfit/wiki/Deadtime-correction]]
     * [[Drawing style|https://github.com/dfujim/bfit/wiki/Drawing-style]]
     * [[Histograms|https://github.com/dfujim/bfit/wiki/Histograms]]
     * [[Labels default|https://github.com/dfujim/bfit/wiki/Labels-default]]
@@ -44,6 +45,7 @@
     * [[Draw residuals as standardized|https://github.com/dfujim/bfit/wiki/Draw-residuals-as-standardized]]
     * [[Draw 1f as PPM shift|https://github.com/dfujim/bfit/wiki/PPM-reference-frequency]]
     * [[Use NBM in asymmetry|https://github.com/dfujim/bfit/wiki/Use-NBM-in-asymmetry]]
+    * [[Use SLR deadtime correction|https://github.com/dfujim/bfit/wiki/Use-SLR-deadtime-correction]]
 
 * **Minimizer**
     * [[curve_fit (trf)|https://github.com/dfujim/bfit/wiki/curve_fit-(trf)]]
