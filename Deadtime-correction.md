@@ -1,5 +1,8 @@
-This window allows the user to toggle the use of [deadtime corrections](https://github.com/dfujim/bfit/wiki/Deadtime) in both time integrated and differentiated run modes. Set the deadtime for TI mode runs to 0 to disable. 
+This window provides some simple tools for determining the [deadtime](https://github.com/dfujim/bfit/wiki/Deadtime) and controlling how bfit applies the correction. 
 
-In bfit, the deadtimes for the SLR (20 and 2h) modes are calculated as the files are read. The upper switch determines whether or not they are used in the asymmetry calculations for both drawing and fitting, and is the same as the [one from the Draw mode menu](https://github.com/dfujim/bfit/wiki/Use-SLR-deadtime-correction). 
-
-The deadtime value is viewable from the [inspect tab](https://github.com/dfujim/bfit/wiki/Inspect-Tab).
+* Year and Run: select the run for which we will attempt to calculate the deadtime correction. 
+* Find: Run the Minuit minimization using the given inputs to find the best deadtime, scaling factor, or both. 
+* Global/local calculation checkbox: switch between using 
+    * the deadtime value entered in the textbox for all deadtime calculations, and
+    * the scaling factor entered in the textbox to determine the deadtime for each individual SLR run. 
+* Activate checkbox: if disabled, don't apply any correction (default)
