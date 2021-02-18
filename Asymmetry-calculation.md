@@ -19,6 +19,8 @@ In this case, bfit automatically removes the prebeam histogram bins as indicated
 
 From pulsed beam mode one can also estimate the [deadtime](https://github.com/dfujim/bfit/wiki/Deadtime) of the rate counters. 
 
+No background subtraction or estimate from pre-beam bins is present. 
+
 ### Combining scans
 
 In time-integrated run modes, many scans are taken and are saved as a function of time. These multi-scan runs are considered to be a single scan with long integration time. Histogram bins are summed according to their frequency bin, and the errors are calculated according to a Poisson distribution. The asymmetry is then calculated from the summed histograms. 
