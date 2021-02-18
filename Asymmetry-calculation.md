@@ -6,7 +6,7 @@ While the calculation for β-NMR and β-NQR is the same, the geometry of the two
 
 | Combined | Split | Other |
 | :-- | :-- | :-- |
-| [Combined Asymmetry](https://github.com/dfujim/bfit/wiki/Combined-Asymmetry) | [Split Helicity](https://github.com/dfujim/bfit/wiki/Combined-Asymmetry) | [Alpha Diffusion](https://github.com/dfujim/bfit/wiki/Alpha-Diffusion) |
+| [Combined Asymmetry](https://github.com/dfujim/bfit/wiki/Combined-Asymmetry) | [Split Helicity](https://github.com/dfujim/bfit/wiki/Split-Helicity) | [Alpha Diffusion](https://github.com/dfujim/bfit/wiki/Alpha-Diffusion) |
 | [Normalized Combined](https://github.com/dfujim/bfit/wiki/Normalized-Combined) | [Split Counters](https://github.com/dfujim/bfit/wiki/Split-Counters) | [Histograms](https://github.com/dfujim/bfit/wiki/Raw-Histograms) |
 | [Combined Normalized](https://github.com/dfujim/bfit/wiki/Combined-Normalized) | [Positive/Negative Helicity](https://github.com/dfujim/bfit/wiki/Positive-Negative-Helicity) | |
 | [Shifted Combined](https://github.com/dfujim/bfit/wiki/Shifted-Combined) | [Shifted Split](https://github.com/dfujim/bfit/wiki/Shifted-Split) | |
