@@ -6,18 +6,20 @@ While the calculation for β-NMR and β-NQR is the same, the geometry of the two
 
 | Combined | Split | Other |
 | :-- | :-- | :-- |
-| [Combined Asymmetry](https://github.com/dfujim/bfit/wiki/Combined-Asymmetry) | [Split Helicity](https://github.com/dfujim/bfit/wiki/Split-Helicity) | [Alpha Diffusion](https://github.com/dfujim/bfit/wiki/Alpha-Diffusion) |
-| [Normalized Combined](https://github.com/dfujim/bfit/wiki/Normalized-Combined) | [Split Counters](https://github.com/dfujim/bfit/wiki/Split-Counters) | [Histograms](https://github.com/dfujim/bfit/wiki/Raw-Histograms) |
-| [Combined Normalized](https://github.com/dfujim/bfit/wiki/Combined-Normalized) | [Positive/Negative Helicity](https://github.com/dfujim/bfit/wiki/Positive-Negative-Helicity) | |
-| [Shifted Combined](https://github.com/dfujim/bfit/wiki/Shifted-Combined) | [Shifted Split](https://github.com/dfujim/bfit/wiki/Shifted-Split) | |
-| | [Matched Helicity](https://github.com/dfujim/bfit/wiki/Matched-Helicity) | |
-| | [Matched Peak Finding](https://github.com/dfujim/bfit/wiki/Matched-Peak-Finding) | |
+| [Combined Asymmetry] | [Split Helicity] | [Alpha Diffusion] |
+| [Normalized Combined] | [Split Counters] | [Histograms] |
+| [Combined Normalized] | [Positive/Negative Helicity] | |
+| [Shifted Combined] | [Shifted Split] | |
+| | [Matched Helicity] | |
+| | [Matched Peak Finding] | |
 
 ### Pulsed beam mode
 
-In this case, bfit automatically removes the prebeam histogram bins as indicated by the PPG parameters stored in the run header. The only exception are a few NQR runs where the PPG parameters contain an off-by-one error. In this case, a warning is printed that the behaviour has changed and a threshold is applied to find the prebeam bins. The prebeam bins may be viewed by drawing the [raw histograms](https://github.com/dfujim/bfit/wiki/Raw-Histograms).
+In this case, bfit automatically removes the prebeam histogram bins as indicated by the PPG parameters stored in the run header. The only exception are a few NQR runs where the PPG parameters contain an off-by-one error. In this case, a warning is printed that the behaviour has changed and a threshold is applied to find the prebeam bins. The prebeam bins may be viewed by drawing the raw [Histograms].
 
-From pulsed beam mode one can also estimate the [deadtime](https://github.com/dfujim/bfit/wiki/Deadtime) of the rate counters. 
+From pulsed beam mode one can also estimate the [deadtime] of the rate counters. 
+
+Daughter activity corrections are needed and implemented for [<sup>31</sup>Mg]. 
 
 No background subtraction or estimate from pre-beam bins is present. 
 
@@ -35,6 +37,24 @@ This mode measures as a function of frequency and time, so one can either plot t
 
 | 2e mode draw types |
 | :-- |
-| [Raw](https://github.com/dfujim/bfit/wiki/Raw) |
-| [Difference Combined](https://github.com/dfujim/bfit/wiki/Difference-Combined) |
-| [Slopes Combined](https://github.com/dfujim/bfit/wiki/Slopes-Combined) |
+| [Raw] |
+| [Difference Combined] |
+| [Slopes Combined] |
+
+[<sup>31</sup>Mg]: https://github.com/dfujim/bfit/wiki/Activity-corrections-for-31Mg
+[Alpha Diffusion]: https://github.com/dfujim/bfit/wiki/Alpha-Diffusion
+[Combined Asymmetry]: https://github.com/dfujim/bfit/wiki/Combined-Asymmetry
+[Combined Normalized]: https://github.com/dfujim/bfit/wiki/Combined-Normalized
+[deadtime]: https://github.com/dfujim/bfit/wiki/Deadtime
+[Difference Combined]: https://github.com/dfujim/bfit/wiki/Difference-Combined
+[Histograms]: https://github.com/dfujim/bfit/wiki/Raw-Histograms
+[Matched Helicity]: https://github.com/dfujim/bfit/wiki/Matched-Helicity
+[Matched Peak Finding]: https://github.com/dfujim/bfit/wiki/Matched-Peak-Finding
+[Normalized Combined]: https://github.com/dfujim/bfit/wiki/Normalized-Combined
+[Positive/Negative Helicity]: https://github.com/dfujim/bfit/wiki/Positive-Negative-Helicity
+[Raw]: https://github.com/dfujim/bfit/wiki/Raw
+[Shifted Combined]: https://github.com/dfujim/bfit/wiki/Shifted-Combined
+[Shifted Split]: https://github.com/dfujim/bfit/wiki/Shifted-Split
+[Slopes Combined]: https://github.com/dfujim/bfit/wiki/Slopes-Combined
+[Split Counters]: https://github.com/dfujim/bfit/wiki/Split-Counters
+[Split Helicity]: https://github.com/dfujim/bfit/wiki/Split-Helicity
