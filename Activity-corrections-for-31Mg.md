@@ -1,3 +1,5 @@
+<!-- Authored by Ryan M. L. McFadden -->
+
 For β-NMR probes that require multiple decay steps to achieve stability,
 a time-dependent correction factor must be introduced in order to accurately
 extract the spin-lattice relaxation (SLR) time
