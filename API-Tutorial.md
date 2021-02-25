@@ -1,8 +1,8 @@
-The bfit API is designed to provide some basic functionality needed for the specifics of the data collected. These largely include fitting functions for both pulsed and continuous implantation, as well as a few helper functions to aid in sharing parameters and accessing the minuit minimizer. In the following example we will load an SLR run, fit it with a pulsed stretched exponential function. We will then load a second and fit both with shared amplitudes. 
+The bfit API is designed to provide some basic functionality needed for the specifics of the data collected. These largely include fitting functions for both pulsed and continuous implantation, as well as a few helper functions to aid in sharing parameters and accessing the [minuit] minimizer. In the following example we will load an SLR run, fit it with a pulsed stretched exponential function. We will then load a second and fit both with shared amplitudes. 
 
-# Fetching data with [bdata](https://github.com/dfujim/bdata)
+# Fetching data with [bdata]
 
-First we need to get our data loaded into python. This is most easily done with the [bdata](https://github.com/dfujim/bdata) package, which can be done in the following way. 
+First we need to get our data loaded into python. This is most easily done with the [bdata] package, which can be done in the following way. 
 
 ```python
 import bdata as bd
@@ -142,3 +142,7 @@ with the first sub-array corresponding to the first run loaded. We note that the
 The drawn output simply appends each run after each other to quickly check the fit quality: 
 
 [[images/Figure_3.png]]
+
+
+[bdata]: https://github.com/dfujim/bdata
+[minuit]: https://iminuit.readthedocs.io
