@@ -1,5 +1,7 @@
 The main purpose of the Inspect tab is to provide a space where all of the details of a single run can be reviewed. 
 
+[[images/inspect_tab.png]]
+
 From top to bottom, left to right, here is a list of the interactive GUI objects in the tab: 
 
 * **Year spinbox**: 
