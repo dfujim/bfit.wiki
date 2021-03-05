@@ -1,5 +1,7 @@
 The main purpose of the Fit tab is to fit the fetched data, and to display the results. Also provides options for exporting and doing some basic processing of the fit results. 
 
+[[images/fit_tab.png]]
+
 From top to bottom, left to right, here is a list of the interactive GUI objects in the tab:
 
 ### Fit Function 
