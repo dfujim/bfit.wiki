@@ -1,5 +1,7 @@
 The main purpose of the Fetch tab is to select and prepare the data for fitting. 
 
+[[images/fetch_tab.png]]
+
 From top to bottom, left to right, here is a list of the interactive GUI objects in the tab:
 
 ### Specify Files
