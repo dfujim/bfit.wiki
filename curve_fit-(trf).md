@@ -1,6 +1,6 @@
 With this option selected, bfit uses [[scipy.optimize.curve_fit|https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.curve_fit.html]] to do the minimization in fitting operations (both global and individual, as well as constrained). 
 
-The fit a model calculation, however always uses the migrad algorithm. 
+Fitting a model calculation, however, always uses the migrad algorithm. 
 
 The curve_fit function has a number of available agorithms, bfit uses the trf algorithm.
 
