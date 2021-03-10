@@ -29,7 +29,7 @@ with the x-axis as time and the y-axis as asymmetry.
 
 # Fitting a single run
 
-We then need to get the fit function, and tell it which probe and beam on duration were used. We will use the minuit object provided by bfit to do the minimization, however any python minimizer can be used (for example, [curve_fit](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.curve_fit.html)). It may be useful to check out the API reference for the [pulsed stretched exponential function](https://github.com/dfujim/bfit/wiki/Pulsed-Streched-Exponential-Function) and the [minuit wrapper](https://github.com/dfujim/bfit/wiki/Minuit).
+We then need to get the fit function, and tell it which probe and beam on duration were used. We will use the minuit object provided by bfit to do the minimization, however any python minimizer can be used (for example, [curve_fit](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.curve_fit.html)). It may be useful to check out the [API reference](API-Reference) for the [pulsed stretched exponential function](https://github.com/dfujim/bfit/wiki/Pulsed-Streched-Exponential-Function) and the [minuit wrapper](Minuit).
 
 Continuing from where we left off in the last section, 
 
