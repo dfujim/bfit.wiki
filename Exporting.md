@@ -1,6 +1,6 @@
 # Data
 
-Export asymmetry calculations to csv file. Functionality differs based on active tab. 
+Export [asymmetry calculations](Asymmetry-calculation) to csv file. Functionality differs based on active tab. 
 
 **Inspect**
 
