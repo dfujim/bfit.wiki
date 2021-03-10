@@ -6,7 +6,7 @@ Options are the same as in the fit tab parameter draw listbox:
 
 * 1000/T (1/K)
 * B0 Field (T)
-* Chi-Squared
+* [Chi-Squared](Chi-Squared)
 * Cryo Lift Read (mm)
 * Cryo Lift Set (mm)
 * CryoEx Mass Flow
