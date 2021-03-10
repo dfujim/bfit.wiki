@@ -9,4 +9,3 @@ where
 * <img src="https://render.githubusercontent.com/render/math?math=\sigma_y"> is the error in _y_, where <img src="https://render.githubusercontent.com/render/math?math=\sigma_y = \sigma_{ylow}"> if <img src="https://render.githubusercontent.com/render/math?math=f(x) < y"> and <img src="https://render.githubusercontent.com/render/math?math=\sigma_y = \sigma_{yup}"> if <img src="https://render.githubusercontent.com/render/math?math=f(x) > y">
 * <img src="https://render.githubusercontent.com/render/math?math=\sigma_{xlow}"> is the lower error in x
 * <img src="https://render.githubusercontent.com/render/math?math=\sigma_{xup}"> is the upper error in x
-
