@@ -1,4 +1,4 @@
-With this option selected, bfit uses [scipy.optimize.curve_fit] to do the minimization in fitting operations (both global and individual, as well as constrained). 
+With this option selected, bfit uses [scipy.optimize.curve_fit] to do the minimization in fitting operations (both [global](Global-Fitter) and individual, as well as [constrained](Constrained-Fitting)). 
 
 Fitting a model calculation, however, always uses the [migrad](Migrad) algorithm. 
 
