@@ -33,10 +33,10 @@ Each data set is not requred to be of the same length.
 
 | Attribute | Description |
 | :-- | :-- |
-| `chi` | list of chisquared values for each data set |
-| `chi_glbl` | global chisqured |
+| `chi2` | array of chisquared values for each data set |
+| `gchi2` | global chisquared |
 | `cov` | fit covarince matrix with unnecessary variables stripped |
-| `cov_runwise` | fit covarince matrix run-by-run with all needed inputs |
+| `covariance` | fit covarince matrix run-by-run with all needed inputs |
 | `fn` | list of fitting function handles |
 | `fixed` | list of fixed variables (corresponds to input) |
 | `fprime_dx` | x spacing in calculating centered differences derivative |
@@ -46,11 +46,11 @@ Each data set is not requred to be of the same length.
 | `npar` | number of parameters in input function |
 | `nsets` | number of data sets |
 | `par` | fit results with unnecessary variables stripped |
-| `par_runwise` | fit results run-by-run with all needed inputs |
+| `values` | fit results run-by-run with all needed inputs |
 | `shared` | array of bool of `len = npar`, share parameter if true |
 | `sharing_links` | 2D array of ints, linking global inputs to function-wise inputs |
 | `std_l`, `std_u` | lower/upper errors with unnecessary variables stripped |
-| `std_l_runwise`, `std_u_runwise` | lower/upper errors run-by-run with all needed inputs |
+| `lower`, `upper` | lower/upper errors run-by-run with all needed inputs |
 | `x` | input array of x data sets [array1, array2, ...] |
 | `xcat` | concatenated x data for global fitting |
 | `y` | input array of y data sets [array1, array2, ...] |
