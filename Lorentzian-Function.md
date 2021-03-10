@@ -4,7 +4,7 @@ def lorentzian(freq, peak, fwhm, amp)
 An inverted Lorentzian function (positive amplitude results in negative output) for fitting β-NMR resonances ([[source|https://github.com/dfujim/bfit/blob/master/bfit/fitting/functions.py]]).
 
 ## Arguments
-* `freq`: Frequencies at which to evaluate the Lorentzian. Can be a `float` or an `np.ndarray`
+* `freq`: Frequencies at which to evaluate the Lorentzian. Can be a `float` or an [`np.ndarray`]
 * `peak`: Location of the peak
 * `fwhm`: Full width at the half-maximum
 * `amp`: Height of the function (minimum value, given that the function is inverted)
@@ -21,3 +21,5 @@ See also [wolfram alpha](https://mathworld.wolfram.com/LorentzianFunction.html) 
 ```python
 lorentzian(np.arange(100), 50, 10, 1)
 ```
+
+[`np.ndarray`]: https://numpy.org/doc/stable/reference/generated/numpy.ndarray.html
