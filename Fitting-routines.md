@@ -26,7 +26,8 @@ class fitter(object):
     param_names = {'Exp': ('1_T1', 'amp'), # ...
                   }
     
-    # nice parameter names for labels - must be one to one unique for later inversion
+    # nice parameter names for labels - must be one to one unique for later 
+    # inversion
     pretty_param = {'1_T1': r'$1 / T_1$ (s$^{-1}$)', 
                     'amp':  'Amplitude', # ... 
                    }
