@@ -20,7 +20,7 @@ Press fit at the bottom to run the fit. The fitting routine used is that which i
 
 The global parameters defined in the constraints have their results shown in the popup window. 
 
-The corresponding parameters in the main window are calculated for each run and copied into the main [bfit fitting tab](https://github.com/dfujim/bfit/wiki/Fit-Tab), as are the Chi-squared and the global Chi-squared. The errors of the calculated parameters are found as in the following example 
+The corresponding parameters in the main window are calculated for each run and copied into the main [bfit fitting tab](https://github.com/dfujim/bfit/wiki/Fit-Tab), as are the [Chi-Squared](Chi-Squared) and the global [Chi-Squared](Chi-Squared). The errors of the calculated parameters are found as in the following example 
 
 ```
 error(parameter) = abs( f(a, b) - f(a+a_error, b+b_error) )
