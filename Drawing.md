@@ -2,11 +2,11 @@ See also the [drawing rules](https://github.com/dfujim/bfit/wiki/Drawing-Rules).
 
 # Draw New
 
-### Inspect Tab
+### [Inspect Tab](Inspect-Tab)
 
 Create a new figure window for each run drawn, except the updating run. The updating run is always drawn as stacked. 
 
-### Fetch Tab
+### [Fetch Tab](Fetch-Tab)
 
 **Drawing from run list**: Create a new figure window for each run drawn. Fit lines are drawn as stacked in the window of the corresponding data.
 
@@ -14,11 +14,11 @@ Create a new figure window for each run drawn, except the updating run. The upda
 
 # Draw Stack
 
-### Inspect Tab
+### [Inspect Tab](Inspect-Tab)
 
 Draw within the window which last had user focus (last selected). Removes data corresponding to the run which is being drawn, and re-draws it. 
 
-### Fetch Tab
+### [Fetch Tab](Fetch-Tab)
 
 **Drawing from run list**: Draw within the window which last had user focus (last selected). Removes data/fit corresponding to the run which is being drawn, and re-draws it. 
 
