@@ -14,13 +14,13 @@ peak = amp*np.sqrt(ENRG/E0)
 
 * **Reserved function parameter names**: Each constraint equation must define one of these names. The parameter is then appropriately replaced by the entered equation. 
 
-Press fit at the bottom to run the fit. The fitting routine used is that which is selected in the main bfit window, for example [curve_fit](https://github.com/dfujim/bfit/wiki/curve_fit-(trf)) or [migrad](https://github.com/dfujim/bfit/wiki/migrad).
+Press fit at the bottom to run the fit. The fitting routine used is that which is selected in the main bfit window, for example [curve_fit](curve_fit-(trf)) or [migrad](migrad).
 
 ## Output
 
 The global parameters defined in the constraints have their results shown in the popup window. 
 
-The corresponding parameters in the main window are calculated for each run and copied into the main [bfit fitting tab](https://github.com/dfujim/bfit/wiki/Fit-Tab), as are the [Chi-Squared](Chi-Squared) and the global [Chi-Squared](Chi-Squared). The errors of the calculated parameters are found as in the following example 
+The corresponding parameters in the main window are calculated for each run and copied into the main [bfit fitting tab](Fit-Tab), as are the [Chi-Squared](Chi-Squared) and the global [Chi-Squared](Chi-Squared). The errors of the calculated parameters are found as in the following example 
 
 ```
 error(parameter) = abs( f(a, b) - f(a+a_error, b+b_error) )
