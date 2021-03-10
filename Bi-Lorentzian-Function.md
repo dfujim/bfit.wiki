@@ -20,5 +20,5 @@ Superimposed [Lorentzian] equations with the same shape as `freq`. Equivalent to
 bilorentzian(np.arange(100), 50, 10, 1, 0.1, 0.5)
 ```
 
-[Lorentzian]: Lorentzian
+[Lorentzian]: Lorentzian-Function
 [`np.ndarray`]: https://numpy.org/doc/stable/reference/generated/numpy.ndarray.html
