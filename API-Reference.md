@@ -33,5 +33,5 @@
 | :-- | :-- |
 |[`minuit(fn, x, y, dy=None, dx=None, dy_low=None, dx_low=None, fn_prime=None, fn_prime_dx=1e-6, name=None, start=None, error=None, limit=None, fix=None, print_level=1, **kwargs)`](Minuit) | iminuit wrapper with pre-defined least squares equations for ease of use |
 |[`global_fitter(fn, x, y, dy=None, dx=None, dy_low=None, dx_low=None, shared=None, fixed=None, metadata=None, fprime_dx=1e-6)`](Global-Fitter) | Chi-squared minimization with parameters shared across multiple data sets |
-|[`global_bdata_fitter(data, fn, xlims=None, rebin=1, asym_mode='c', **kwargs)`](Global-Fitter-for-β-NMR) | Same as `global_fitter` but with β-NMR specific input |
+|[`global_bdata_fitter(data, fn, xlims=None, rebin=1, asym_mode='c', **kwargs)`](Global-Fitter-for-β-NMR) | Same as [`global_fitter`](Global-Fitter) but with β-NMR specific input |
 |[`fit_bdata(data, fn, omit=None, rebin=None, shared=None, hist_select='', xlims=None, asym_mode='c', fixed=None, minimizer='migrad+minos', **kwargs)`](Fit-bdata) | β-NMR fitting backend for GUI |
