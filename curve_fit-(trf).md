@@ -1,8 +1,8 @@
-With this option selected, bfit uses [[scipy.optimize.curve_fit|https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.curve_fit.html]] to do the minimization in fitting operations (both global and individual, as well as constrained). 
+With this option selected, bfit uses [scipy.optimize.curve_fit] to do the minimization in fitting operations (both global and individual, as well as constrained). 
 
-Fitting a model calculation, however, always uses the migrad algorithm. 
+Fitting a model calculation, however, always uses the [migrad](Migrad) algorithm. 
 
-The curve_fit function has a number of available agorithms, bfit uses the trf algorithm.
+The [curve_fit] function has a number of available algorithms, bfit uses the trf algorithm.
 
 From the scipy documentation: 
 
@@ -14,3 +14,6 @@ From the scipy documentation:
 
 > J. J. More, “The Levenberg-Marquardt Algorithm: Implementation and Theory,” Numerical Analysis, ed. G. A. Watson, Lecture Notes in Mathematics 630, Springer Verlag, pp. 105-116, 1977 ([[link|https://link.springer.com/chapter/10.1007%2FBFb0067700]]).
 
+[scipy.optimize.curve_fit]: https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.curve_fit.html
+
+[curve_fit]: https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.curve_fit.html
