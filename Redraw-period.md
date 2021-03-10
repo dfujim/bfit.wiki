@@ -1,1 +1,1 @@
-Set the period for the periodic redraw checkbox in the Inspect tab. Default is 10 seconds. 
+Set the period for the periodic redraw checkbox in the [Inspect tab](Inspect-Tab). Default is 10 seconds. 
