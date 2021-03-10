@@ -1,8 +1,8 @@
-Set the default labels for matplotlib legends. 
+Set the default labels for [matplotlib](https://matplotlib.org/) legends. 
 
 Default: run ID (year.run). 
 
-Options are the same as in the fit tab parameter draw listbox: 
+Options are the same as in the [fit tab](Fit-Tab) parameter draw listbox: 
 
 * 1000/T (1/K)
 * B0 Field (T)
