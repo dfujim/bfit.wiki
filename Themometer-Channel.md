@@ -10,4 +10,6 @@ to use either channel A, channel B or the average of the two as the temperature 
 
 The average is taken without regard to the error, however the error is propagated properly, adding in quadrature. 
 
-When the cyro-oven is in place, the default is set to `oven_readC`.
+When the [cyro-oven] is in place, the default is set to `oven_readC`.
+
+[cryo-oven]: https://open.library.ubc.ca/cIRcle/collections/ubctheses/24/items/1.0388862
