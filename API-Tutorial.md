@@ -29,7 +29,7 @@ with the x-axis as time and the y-axis as asymmetry.
 
 # Fitting a single run
 
-We then need to get the fit function, and tell it which probe and beam on duration were used. We will use the minuit object provided by bfit to do the minimization, however any python minimizer can be used (for example, [curve_fit](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.curve_fit.html)). It may be useful to check out the [API reference](API-Reference) for the [pulsed stretched exponential function](https://github.com/dfujim/bfit/wiki/Pulsed-Streched-Exponential-Function) and the [minuit wrapper](Minuit).
+We then need to get the fit function, and tell it which probe and beam on duration were used. We will use the minuit object provided by bfit to do the minimization, however any python minimizer can be used (for example, [curve_fit](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.curve_fit.html)). It may be useful to check out the [API reference](API-Reference) for the [pulsed stretched exponential function](Pulsed-Streched-Exponential-Function) and the [minuit wrapper](Minuit).
 
 Continuing from where we left off in the last section, 
 
@@ -88,7 +88,7 @@ which are the results of calls to the [iminuit package](https://iminuit.readthed
 
 # Shared parameter fitting
 
-We now turn to a more complicated fit, where we shared a parameter across two runs. In this case that parameter is the amplitude. While there is a [global fitter wrapper specific to β-NMR](β), we will use the base class to show its functionality. You may want to refer to the documentation for the [global fitter object](https://github.com/dfujim/bfit/wiki/Global-Fitter). 
+We now turn to a more complicated fit, where we shared a parameter across two runs. In this case that parameter is the amplitude. While there is a [global fitter wrapper specific to β-NMR](Global-Fitter-for-β-NMR), we will use the base class to show its functionality. You may want to refer to the documentation for the [global fitter object](Global-Fitter). 
 
 ```python
 import bdata as bd
