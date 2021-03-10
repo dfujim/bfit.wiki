@@ -31,10 +31,6 @@ class fitter(object):
                     'amp':  'Amplitude', # ... 
                    }
 
-    # dictionary of initial parameters
-    par_values = {}
-    fn_list = {}
-
     # define list of ok run modes 
     valid_asym_modes = ('c', 'p', # ...
                        )
