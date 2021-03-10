@@ -7,7 +7,7 @@ class pulsed_exp(lifetime, pulse_len)
 ```
 
 * `lifetime`: Nuclear lifetime of the probe. See also [lifetimes defined in bdata](https://github.com/dfujim/bdata#life)
-* `pulse_len`: Duration of the beam on pulse in seconds. See also the `get_pulse_s` function from [bdata](https://github.com/dfujim/bdata#bdata)
+* `pulse_len`: Duration of the beam on pulse in seconds. See also the `pulse_s` [bdata](https://github.com/dfujim/bdata#bdata) property 
 
 ## Call
 ```python
