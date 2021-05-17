@@ -70,12 +70,12 @@ To launch the GUI from a terminal simply call `bfit`, if this fails, one can als
 
 # Testing
 
-Testing your installation of [bfit] is most easily accomplished throught the
-collection of functions available within:
+Testing your installation of [bfit] is accomplished by running 
 
-```python
-from bfit import test
 ```
+pytest
+``` 
+within the installation folder. Note that some tests, particularly those involving drawing, fail when run as group in this environment, but they should pass on a second attempt: `pytest --lf`. 
 
 Additionally, results from [bfit] may be compared directly against those from a
 number of independently developed applications:
