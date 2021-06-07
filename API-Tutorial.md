@@ -38,7 +38,7 @@ from bfit import minuit, pulsed_strexp
 
 # set the pulse fit function details
 li_lifetime = bd.life.Li8
-pulse_length = data.get_pulse_s() 
+pulse_length = data.pulse_s
 p_str_exp = pulsed_strexp(li_lifetime, pulse_length) # this is your fit function 
 
 # do the fit with minos errors
@@ -108,7 +108,7 @@ a = dat[:, 1]
 da = dat[:, 2]
 
 # get pulse length
-p_len = [d.get_pulse_s() for d in bdat]
+p_len = [d.pulse_s for d in bdat]
 
 # make fit functions
 fn = [pulsed_strexp(bd.life.Li8, p) for p in p_len]
@@ -123,10 +123,14 @@ gf.fit(minimizer='trf')
 gf.draw('append')
 
 # print results to screen (1/T1, beta, amp)
-par, std_l, std_u, cov = gf.get_par()
+par = gf.values
+std_lower = gf.lower
+std_upper = gf.upper
+cov = gf.covariance
+
 print(par)
 
-gchi, chi = gf.get_chi()
+gchi, chi = gf.gchi2, gf.chi2
 print(gchi)
 ```
 
