@@ -14,6 +14,7 @@ and the following are handelled automatically when retrieving [bfit] from the [P
 - [Matplotlib] : comprehensive library for creating static, animated, and
   interactive visualizations in [Python].
 - [pandas] : a fast, powerful, flexible and easy to use data analysis/manipulation tool.
+- [pytest] : a mature full-featured Python testing tool that helps you write better programs.
 - [PyYAML] : a next generation [YAML] parser and emitter for [Python].
 - [requests] : an elegant and simple [HTTP] library for [Python],
   built for human beings.
@@ -114,6 +115,7 @@ For example, have a look at the header information for [`data/BNMR/2020/040123.m
 [pandas]: https://pandas.pydata.org/
 [Matplotlib]: https://matplotlib.org/
 [Tkinter]: https://wiki.python.org/moin/TkInter
+[pytest]: https://docs.pytest.org/en/6.2.x/
 [PyYAML]: https://pyyaml.org/
 [tqdm]: https://github.com/tqdm/tqdm
 [requests]: https://requests.readthedocs.io/en/master/
