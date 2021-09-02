@@ -27,6 +27,8 @@ No background subtraction or estimate from pre-beam bins is present.
 
 In time-integrated run modes, many scans are taken and are saved as a function of time. These multi-scan runs are considered to be a single scan with long integration time. Histogram bins are summed according to their frequency bin, and the errors are calculated according to a Poisson distribution. The asymmetry is then calculated from the summed histograms. 
 
+This scan combination strategy is employed even in the case of [baseline corrections].
+
 ### Alpha-tagged modes
 
 In 2h mode, betas may be selected which are in coincidence with an alpha or not. Computations are otherwise as in other time-resolved modes.
@@ -58,3 +60,4 @@ This mode measures as a function of frequency and time, so one can either plot t
 [Slopes Combined]: https://github.com/dfujim/bfit/wiki/Slopes-Combined
 [Split Counters]: https://github.com/dfujim/bfit/wiki/Split-Counters
 [Split Helicity]: https://github.com/dfujim/bfit/wiki/Split-Helicity
+[baseline corrections]: https://github.com/dfujim/bfit/wiki/Scan-Baseline-Corrections
