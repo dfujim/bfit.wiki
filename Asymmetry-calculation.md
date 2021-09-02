@@ -1,6 +1,6 @@
 The beta-asymmetry is directly proportional to the nuclear spin polarization of the implanted population. Its calculation is therefore very important for the analysis of the data in these experiments. bfit offers many options for the calculation of asymmetry, each for a different purpose.  
 
-While the calculation for β-NMR and β-NQR is the same, the geometry of the two spectrometers is different, and thus the labelling of the detectors. In the below, we assume the β-NMR spectrometer with forward (F) and backward (B) detectors. In NQR, simply associate "F" with "R" (right) and "B" with "L" (left). In the case where the neutral beam monitors (NBM) are used, the association is F -> NBMF and B -> NBMB.
+While the calculation for β-NMR and β-NQR is the same, the geometry of the two spectrometers is different, and thus the labelling of the detectors. In the below, we assume the β-NMR spectrometer with forward (`F`) and backward (`B`) detectors. In NQR, simply associate `F` with `R` (right) and `B` with `L` (left). In the case where the neutral beam monitors (NBM) are used, the association is `F` -> `NBMF` and `B` -> `NBMB`.
 
 ### Calculation Modes
 
