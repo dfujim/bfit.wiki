@@ -16,4 +16,4 @@ Welcome to the bfit wiki! This documentation covers the usage and functionality 
 
 Please refer to [my thesis](https://dx.doi.org/10.14288/1.0401227) (chapter 3, primarily) for details on the theory of β-NMR and the calculations used in this software.
 
-To cite bfit, please see [[this page|https://github.com/dfujim/bfit/wiki/Citing-bfit]]
+To cite bfit, please see [[this page|https://github.com/dfujim/bfit/wiki/Citing-bfit]].
