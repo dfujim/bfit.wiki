@@ -17,7 +17,7 @@ From top to bottom, left to right, here is a list of the interactive GUI objects
     * Do the fit, draw the results, and display the output to the screen.
     * Shortcut: `Enter` when focus is on tab, or not on the fit results frame. 
 
-* **Constrained Fit button**:
+* **Constrain button**:
     * Show options for [[constrained fitting|Constrained Fitting]]
 
 * **Set Result as P0 button**:
