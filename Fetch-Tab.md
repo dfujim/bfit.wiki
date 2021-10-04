@@ -27,11 +27,16 @@ From top to bottom, left to right, here is a list of the interactive GUI objects
     * If white: run removed from fitting tab
 
 * **Rebin spinbox**:
+    * Combines data bins (time or freq) by summing counts over N adjacent bins
     * Allows for rebinning the run on draw and (possibly) fitting.
     * Will rebin all runs (not just runs from mode "2"). 
 
-* **Bin removal entry**:
-    * For mode "1" runs, remove bins which contain bad data from the drawing and fitting. 
+* **Prep Data button**:
+    * Allows one to set some data-specific settings
+        * Rebin: linked to rebin spinbox (above)
+        * Bin omission: omit these bins by index in the final calculation
+        * Scan omission: omit the last scan if not complete
+        * Baseline flattening: attempt to flatten the baseline by fitting a linear line. Use the input N to decide how many bins are used to determine the baseline. 
 
 * **Label entry**:
     * Enter how the run will be labelled in the figure. 
