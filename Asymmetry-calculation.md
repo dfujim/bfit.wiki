@@ -1,6 +1,6 @@
 The beta-asymmetry is directly proportional to the nuclear spin polarization of the implanted population. Its calculation is therefore very important for the analysis of the data in these experiments. bfit offers many options for the calculation of asymmetry, each for a different purpose.  
 
-While the calculation for β-NMR and β-NQR is the same, the geometry of the two spectrometers is different, and thus the labelling of the detectors. In the below, we assume the β-NMR spectrometer with forward (F) and backward (B) detectors. In NQR, simply associate "F" with "R" (right) and "B" with "L" (left). In the case where the neutral beam monitors (NBM) are used, the association is F -> NBMF and B -> NBMB.
+While the calculation for β-NMR and β-NQR is the same, the geometry of the two spectrometers is different, and thus the labelling of the detectors. In the below, we assume the β-NMR spectrometer with forward (`F`) and backward (`B`) detectors. In NQR, simply associate `F` with `R` (right) and `B` with `L` (left). In the case where the neutral beam monitors (NBM) are used, the association is `F` -> `NBMF` and `B` -> `NBMB`.
 
 ### Calculation Modes
 
@@ -26,6 +26,8 @@ No background subtraction or estimate from pre-beam bins is present.
 ### Combining scans
 
 In time-integrated run modes, many scans are taken and are saved as a function of time. These multi-scan runs are considered to be a single scan with long integration time. Histogram bins are summed according to their frequency bin, and the errors are calculated according to a Poisson distribution. The asymmetry is then calculated from the summed histograms. 
+
+This scan combination strategy is employed even in the case of [baseline corrections].
 
 ### Alpha-tagged modes
 
@@ -58,3 +60,4 @@ This mode measures as a function of frequency and time, so one can either plot t
 [Slopes Combined]: https://github.com/dfujim/bfit/wiki/Slopes-Combined
 [Split Counters]: https://github.com/dfujim/bfit/wiki/Split-Counters
 [Split Helicity]: https://github.com/dfujim/bfit/wiki/Split-Helicity
+[baseline corrections]: https://github.com/dfujim/bfit/wiki/Scan-Baseline-Corrections

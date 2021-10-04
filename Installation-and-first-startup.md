@@ -2,15 +2,15 @@
 
 The following packages/applications are needed prior to [bfit] installation:
 - [Python] 3.6 or higher: a dynamically typed programming language. [[install](https://wiki.python.org/moin/BeginnersGuide/Download)]
-- [Tkinter] : [Python]'s de-factor standard GUI package. [[install](https://tkdocs.com/tutorial/install.html)]
-- [Cython] : [C]-language extensions for [Python]. [[install](https://cython.readthedocs.io/en/latest/src/quickstart/install.html)]
-- [NumPy] : array programming library for [Python]. [[install](https://numpy.org/install/)]
+- [Tkinter] : [Python]'s de facto standard GUI package. [[install](https://tkdocs.com/tutorial/install.html)]
 
 and the following are handelled automatically when retrieving [bfit] from the [PyPI]:
 
 - [argparse] : a parser for command-line options, arguments and sub-commands.
 - [bdata] : data structures and algorithms for retrieving/processing [TRIUMF] β-NMR/β-NQR data.
 - [iminuit] : a [Jupyter]-friendly [Python] interface for the [MINUIT2] library.
+- [Cython] : [C]-language extensions for [Python]. [[install](https://cython.readthedocs.io/en/latest/src/quickstart/install.html)]
+- [NumPy] : array programming library for [Python]. [[install](https://numpy.org/install/)]
 - [Matplotlib] : comprehensive library for creating static, animated, and
   interactive visualizations in [Python].
 - [pandas] : a fast, powerful, flexible and easy to use data analysis/manipulation tool.
@@ -45,11 +45,11 @@ heirarchy:
 
 ```
 /path/
-    bnmr/
-    bnqr/
-        2017/
-        2018/
-            045123.msr
+|----bnmr/
+|----bnqr/
+|-------2017/
+|-------2018/
+|-----------045123.msr
 ```
 
 Here, the folders `/path/bnmr/` and `/path/bnqr/` both contain runs
