@@ -1,3 +1,5 @@
+While there are many functions and objects necessary for the GUI to run, we detail here those which have been written with the intent of being used as a part of the public API. 
+
 # Brief Summary
 
 ### Functions
