@@ -2,6 +2,7 @@ Welcome to the bfit wiki! This documentation covers the usage and functionality 
 
 * [[Installation and first startup|https://github.com/dfujim/bfit/wiki/Installation-and-first-startup]]
 * [[Asymmetry calculation details|https://github.com/dfujim/bfit/wiki/Asymmetry-calculation]]
+* [[Developer notes|https://github.com/dfujim/bfit/wiki/Developer-notes]]
 
 ### Graphical User Interface
 
