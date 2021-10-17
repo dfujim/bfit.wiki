@@ -35,6 +35,33 @@ mode_dict = {"1c":"Camp Scan",
     4. See [here](https://github.com/dfujim/bfit/blob/b48c8ee606c914d81ba896182cf9dbd794068ba9/bfit/gui/tab_fileviewer.py#L977) for `1n`, `1d`, `1e`, and `1c` additions
     5. See [here](https://github.com/dfujim/bfit/blob/b48c8ee606c914d81ba896182cf9dbd794068ba9/bfit/gui/tab_fileviewer.py#L1092) for `2e` additions
 
+## 3. Update fetch tab
+
+The following modification must be made in the [`bfit/gui/tab_fetch_files.py`] file: 
+
+1. Add to [`runmode_relabel`](https://github.com/dfujim/bfit/blob/b48c8ee606c914d81ba896182cf9dbd794068ba9/bfit/gui/tab_fetch_files.py#L57) dictionary
+
+```python
+    runmode_relabel = {'20':'SLR (20)', 
+                       '1f':'Frequency Scan (1f/1x)', 
+                       '1x':'Frequency Scan (1f/1x)', 
+                       # etc ... 
+                      }
+```
+
+These are the titles which are shown in the "Run Mode" box.
+
+2. Add to [`equivalent_modes`](https://github.com/dfujim/bfit/blob/b48c8ee606c914d81ba896182cf9dbd794068ba9/bfit/gui/tab_fetch_files.py#L66) list
+
+```python
+    equivalent_modes = [['1f', '1x'], ['20', '2h']]
+```
+
+This list dictates which runs can be fetched together. Otherwise the GUI will try to block the user from fetching these runs simultaneously. 
+
+
+
 [`bdata`]: https://github.com/dfujim/bdata/wiki/bdata
 [`bfit/gui/tab_fileviewer.py`]: https://github.com/dfujim/bfit/blob/master/bfit/gui/tab_fileviewer.py
 [`mode_dict`]: https://github.com/dfujim/bfit/blob/b48c8ee606c914d81ba896182cf9dbd794068ba9/bfit/gui/tab_fileviewer.py#L50
+[`bfit/gui/tab_fetch_files.py`]: https://github.com/dfujim/bfit/blob/master/bfit/gui/tab_fetch_files.py
