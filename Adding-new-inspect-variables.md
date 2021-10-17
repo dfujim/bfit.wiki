@@ -4,7 +4,7 @@ Every now and then there is a new variable which you want to show in the inspect
 
 * If the variable is not in the `bdata.dkeys` dictionary, add it ([see how](https://github.com/dfujim/bdata/wiki/Adding-dkeys)). 
 * Push a new update once that's done, if changes were made ([see how](https://github.com/dfujim/bdata/wiki/Pushing-updates)).
-* Update the bdata dependency in [`setup.py`](https://github.com/dfujim/bfit/blob/master/setup.py). This is in the [`install_requires`](https://github.com/dfujim/bfit/blob/b48c8ee606c914d81ba896182cf9dbd794068ba9:/setup.py#L59) list:
+* Update the bdata dependency in [`setup.py`](https://github.com/dfujim/bfit/blob/master/setup.py). This is in the [`install_requires`](https://github.com/dfujim/bfit/blob/b48c8ee606c914d81ba896182cf9dbd794068ba9/setup.py#L59) list:
 
 ```python
 install_requires = ['cython >= 0.28', 'numpy >= 1.19', 'tqdm >= 4.25.0', # etc ...
