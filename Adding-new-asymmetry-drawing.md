@@ -31,7 +31,7 @@ Note that the order defines the order in which they are shown in the drop-down m
 
 The following steps should be taken to modify [`fitdata.py`](https://github.com/dfujim/bfit/blob/master/bfit/backend/fitdata.py)
 
-1. In the ['draw'](https://github.com/dfujim/bfit/blob/df123866a130ae2d6798fadf0ee6bc1479452844/bfit/backend/fitdata.py#L196) function, add an option which calculates and draws your new asymmetry type. 
+1. In the [`draw`](https://github.com/dfujim/bfit/blob/df123866a130ae2d6798fadf0ee6bc1479452844/bfit/backend/fitdata.py#L196) function, add an option which calculates and draws your new asymmetry type. 
 
 Example:
 
