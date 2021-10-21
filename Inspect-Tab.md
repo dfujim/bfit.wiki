@@ -13,6 +13,7 @@ From top to bottom, left to right, here is a list of the interactive GUI objects
     * Accepts only real runs (not test runs) since test runs do not inherently specify whether it is a NQR run or an NMR run. 
     * If focus is present on the box, use the arrow keys to navigate. 
     * Autocomplete: Fetches the last run which matches the digits already entered. `max(cast_to_int(glob(entry+'*.msr')))`
+    * Merging runs: mash the run numbers together to combine runs. ex: `4061940621` will combine runs `40619` and `40621`.
 
 * **Fetch button**:
     * Retrieves the run from the file system and updates the text boxes for displaying the run info. 
