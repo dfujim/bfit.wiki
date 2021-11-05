@@ -33,6 +33,8 @@ Note that `pip` should point to a (version 3) [Python] executable
 (e.g., `python3`, `python3.8`, etc.).
 If the above does not work, try using `pip3` or `python3 -m pip` instead.
 
+See [here](https://github.com/dfujim/bfit/wiki/Installing-on-Windows) for installation on windows. 
+
 # Optional Setup
 
 For convenience,
