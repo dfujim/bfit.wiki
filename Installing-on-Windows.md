@@ -38,7 +38,7 @@ As described in [this article](https://www.laptopmag.com/articles/use-bash-shell
 * You need to install an xterminal server for windows to enable graphical displays. One such is available [here](https://sourceforge.net/projects/xming/). 
 * Download and run `exe` file. 
 * In your Ubuntu terminal prompt, add line to your `.bashrc` file: 
-    * `export DISPLAY=:0;`
+    * `export DISPLAY=localhost:0.0`
 * Resource `.bashrc` or start a new shell
     * `source .bashrc`
 
