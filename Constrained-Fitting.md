@@ -15,3 +15,8 @@ peak = amp*np.sqrt(ENRG/E0)
 * **Reserved function parameter names**: Each constraint equation must define one of these names. The parameter is then appropriately replaced by the entered equation. 
 
 Press "constrain" at the bottom to add the parameters to the main fitting tab and change the fit function appropriately.
+
+
+# **WARNING**
+
+As of this writing (v4.19.1) the error propagation on the constrained parameters is not treated properly. See [issue 111](https://github.com/dfujim/bfit/issues/111) for details. 
