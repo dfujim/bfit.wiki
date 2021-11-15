@@ -16,7 +16,6 @@ peak = amp*np.sqrt(ENRG/E0)
 
 Press "constrain" at the bottom to add the parameters to the main fitting tab and change the fit function appropriately.
 
-
 # **WARNING**
 
-As of this writing (v4.19.1) the error propagation on the constrained parameters is not treated properly. See [issue 111](https://github.com/dfujim/bfit/issues/111) for details. 
+In version 4.19.2 and later, automatic differentiation from the [jax package](https://jax.readthedocs.io/en/latest/) is used to propagate errors. Prior to this, the error propagation to the constrained parameters is not treated properly. See [issue 111](https://github.com/dfujim/bfit/issues/111) for details. 
