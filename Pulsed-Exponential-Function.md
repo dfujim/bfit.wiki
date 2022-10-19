@@ -38,7 +38,7 @@ where
 * <img src="https://render.githubusercontent.com/render/math?math=1/\tau' = 1/\tau %2B 1/T_1">,
 * <img src="https://render.githubusercontent.com/render/math?math=\Delta"> is the duration of the beam on time.
 
-The above two equations together form the peicewise definition of the pulsed exponential function. 
+The above two equations together form the piecewise definition of the pulsed exponential function. 
 
 ## Example
 ```python
