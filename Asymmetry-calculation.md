@@ -21,7 +21,7 @@ From pulsed beam mode one can also estimate the [deadtime] of the rate counters.
 
 Daughter activity corrections are needed and implemented for [<sup>31</sup>Mg]. 
 
-No background subtraction or estimate from pre-beam bins is present. 
+Background estimation is accomplished by averaging the prebeam bins and subtracting the result from all bins. 
 
 ### Combining scans
 
