@@ -77,6 +77,9 @@ From top to bottom, left to right, here is a list of the interactive GUI objects
     * Remove the same bins from all checked runs.
     * Press enter to apply typed changes. 
 
+* **Baseline bins**:
+    * Number of bins used in calculating the baseline value when drawing as baseline subtracted or normalized
+    * Bins counted from the end of the scan (high freq side)
 
 ### Asymmetry Calculation 
 
